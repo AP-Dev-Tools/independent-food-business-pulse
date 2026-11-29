@@ -243,6 +243,15 @@
       "PUB_BAR": 53521,
       "HOTEL": 15541,
       "total": 315669
+    },
+    {
+      "date": "2026-11-29",
+      "MOBILE": 33202,
+      "RESTAURANT_CAFE": 147374,
+      "TAKEAWAY": 66030,
+      "PUB_BAR": 53522,
+      "HOTEL": 15541,
+      "total": 315669
     }
   ]
 }
