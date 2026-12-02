@@ -1,0 +1,542 @@
+date_added,FHRSID,BusinessName,BusinessType,AddressLine1,AddressLine2,AddressLine3,AddressLine4,PostCode,LocalAuthorityName,RatingValue,RatingDate,SchemeType,NewRatingPending,Latitude,Longitude,AddressSingleLine
+2026-12-02,2020780,Great Wall,Restaurant/Cafe/Canteen,44 Bradford Road,Brighouse,Calderdale,,HD6 1RY,Calderdale,AwaitingInspection,,FHRS,True,53.703414,-1.7788988,"44 Bradford Road, Brighouse, Calderdale, HD6 1RY"
+2026-12-02,2020779,Pear Tree,Restaurant/Cafe/Canteen,Pear Tree Inn,Station Road,Norwood Green,Brighouse,HX3 8QD,Calderdale,AwaitingInspection,,FHRS,True,,,"Pear Tree Inn, Station Road, Norwood Green, Brighouse, HX3 8QD"
+2026-12-02,2021022,Munchies Cafe,Restaurant/Cafe/Canteen,4 Warwick Parade,Clements Green Lane,South Woodham Ferrers,Chelmsford,CM3 5JT,Chelmsford,5,2026-11-18,FHRS,False,51.649262,0.609242,"4 Warwick Parade, Clements Green Lane, South Woodham Ferrers, Chelmsford, CM3 5JT"
+2026-12-02,2020221,Prime Leisure Group,Restaurant/Cafe/Canteen,Ninja Warrior UK,High Bridge,32 - 48 Springfield Road,Chelmsford,CM2 6JX,Chelmsford,AwaitingInspection,,FHRS,False,51.7322487,0.4774611,"Ninja Warrior UK, High Bridge, 32 - 48 Springfield Road, Chelmsford, CM2 6JX"
+2026-12-02,2020811,Thai Nong Khai 17,Restaurant/Cafe/Canteen,at The Woolpack,29 North Street,Stanground,Peterborough,PE2 8HR,Peterborough City,AwaitingInspection,,FHRS,False,52.5622215,-0.2278165,"at The Woolpack, 29 North Street, Stanground, Peterborough, PE2 8HR"
+2026-12-02,2020850,"Chia Studios Batley, Aethel Drinks",Restaurant/Cafe/Canteen,499 Bradford Road,Batley,,,WF17 8LL,Kirklees,AwaitingInspection,,FHRS,False,53.7184955,-1.6394423,"499 Bradford Road, Batley, WF17 8LL"
+2026-12-02,2020856,Gig Kitchen,Restaurant/Cafe/Canteen,Smile Bar and Venue,38 Wakefield Road,Aspley,Huddersfield,HD1 3AQ,Kirklees,AwaitingInspection,,FHRS,False,53.6441661,-1.7751538,"Smile Bar and Venue, 38 Wakefield Road, Aspley, Huddersfield, HD1 3AQ"
+2026-12-02,2020852,Leal Speciality Coffee,Restaurant/Cafe/Canteen,,,,,,Kirklees,AwaitingInspection,,FHRS,False,,,
+2026-12-02,2020848,Sweet Point,Restaurant/Cafe/Canteen,33 Wellington Road,Dewsbury,,,WF13 1HL,Kirklees,AwaitingInspection,,FHRS,False,53.690682,-1.6331987,"33 Wellington Road, Dewsbury, WF13 1HL"
+2026-12-02,2020858,Three Beans Cafe Ltd,Restaurant/Cafe/Canteen,Ribbles Of Holmfirth,27 Hollowgate,Holmfirth,,HD9 2DG,Kirklees,AwaitingInspection,,FHRS,False,53.5692402,-1.7884297,"Ribbles Of Holmfirth, 27 Hollowgate, Holmfirth, HD9 2DG"
+2026-12-02,2020847,Yolkshire Bake House,Restaurant/Cafe/Canteen,3 Moorbottom Road,Thornton Lodge,Huddersfield,,HD1 3JT,Kirklees,AwaitingInspection,,FHRS,False,53.6397296,-1.7978946,"3 Moorbottom Road, Thornton Lodge, Huddersfield, HD1 3JT"
+2026-12-02,2020743,Dropkick Kitchen,Restaurant/Cafe/Canteen,Goldenlands Farm,Punchbowl Lane,,,RH5 4DX,Mole Valley,AwaitingInspection,,FHRS,False,51.2228536,-0.3125677,"Goldenlands Farm, Punchbowl Lane, RH5 4DX"
+2026-12-02,2020744,JUNCTION 9,Restaurant/Cafe/Canteen,27 Church Street,Leatherhead,,,KT22 8DN,Mole Valley,AwaitingInspection,,FHRS,False,51.2944666,-0.3284894,"27 Church Street, Leatherhead, KT22 8DN"
+2026-12-02,2020740,Pavilion Cafe,Restaurant/Cafe/Canteen,Club House Stane Street,Ockley,Dorking,,RH5 5TD,Mole Valley,5,2026-11-19,FHRS,False,51.1466571,-0.363241,"Club House Stane Street, Ockley, Dorking, RH5 5TD"
+2026-12-02,2020747,Ponyton Cafe,Restaurant/Cafe/Canteen,8 Grove Corner  Lower Shott,Bookham,Leatherhead,Surrey,KT23 4LP,Mole Valley,AwaitingInspection,,FHRS,False,51.2768695,-0.373317,"8 Grove Corner  Lower Shott, Bookham, Leatherhead, Surrey, KT23 4LP"
+2026-12-02,2020737,The High Tea Lounge,Restaurant/Cafe/Canteen,20 West Street,Dorking,Surrey,,RH4 1BL,Mole Valley,AwaitingInspection,,FHRS,False,51.2316531,-0.3354934,"20 West Street, Dorking, Surrey, RH4 1BL"
+2026-12-02,2020844,Emilios Bistro,Restaurant/Cafe/Canteen,,2b Floyd Road,Preston,,PR2 6AU,Preston,AwaitingInspection,,FHRS,False,53.7766907,-2.6611756,"2b Floyd Road, Preston, PR2 6AU"
+2026-12-02,1922656,La Afrique Kitchen,Restaurant/Cafe/Canteen,,63 New Hall Lane,Preston,,PR1 5NY,Preston,5,2026-11-18,FHRS,False,53.7618791,-2.6819212,"63 New Hall Lane, Preston, PR1 5NY"
+2026-12-02,1872868,Lavash @ Mad Giant Food Hall,Restaurant/Cafe/Canteen,Unit 6 Animate,Tenterfield Street,Preston,,PR1 2BL,Preston,AwaitingInspection,,FHRS,False,53.761194,-2.7003464,"Unit 6 Animate, Tenterfield Street, Preston, PR1 2BL"
+2026-12-02,1864658,Unit 6 @ Mad Giant Food Hall,Restaurant/Cafe/Canteen,Unit 6 Animate,Tenterfield Street,Preston,,PR1 2BL,Preston,AwaitingInspection,,FHRS,False,53.761194,-2.7003464,"Unit 6 Animate, Tenterfield Street, Preston, PR1 2BL"
+2026-12-02,2021143,Dead Tasty,Restaurant/Cafe/Canteen,The Branksome,152-154 Commercial Road,Bournemouth,,BH2 5LU,"Bournemouth, Christchurch and Poole",AwaitingInspection,,FHRS,False,50.7195584,-1.8860056,"The Branksome, 152-154 Commercial Road, Bournemouth, BH2 5LU"
+2026-12-02,1402390,Freddo Cafe Ltd,Restaurant/Cafe/Canteen,,289b Kinson Road,Bournemouth,,BH10 5HE,"Bournemouth, Christchurch and Poole",AwaitingInspection,,FHRS,False,50.759735,-1.9009196,"289b Kinson Road, Bournemouth, BH10 5HE"
+2026-12-02,2021146,Little Treasures,Restaurant/Cafe/Canteen,,34 Bargates,Christchurch,,BH23 1QL,"Bournemouth, Christchurch and Poole",AwaitingInspection,,FHRS,False,50.7367648,-1.7803937,"34 Bargates, Christchurch, BH23 1QL"
+2026-12-02,818419,Marci,Restaurant/Cafe/Canteen,,883 Christchurch Road,Bournemouth,,BH7 6AU,"Bournemouth, Christchurch and Poole",AwaitingInspection,,FHRS,False,50.730269,-1.826292,"883 Christchurch Road, Bournemouth, BH7 6AU"
+2026-12-02,2020703,Stripe It Golf,Restaurant/Cafe/Canteen,,Unit 6,NX New Industrial Units,Vale of Leven Ind Estate,G82 3PD,West Dunbartonshire,Awaiting Inspection,,FHIS,False,,,"Unit 6, NX New Industrial Units, Vale of Leven Ind Estate, G82 3PD"
+2026-12-02,2020360,Lynns,Restaurant/Cafe/Canteen,9 Dodley Hill Barns,Station Road,Swanbourne,Buckinghamshire,MK17 0SR,Buckinghamshire,AwaitingInspection,,FHRS,False,,,"9 Dodley Hill Barns, Station Road, Swanbourne, Buckinghamshire, MK17 0SR"
+2026-12-02,2020344,"The Anchor Inn, Salterforth",Restaurant/Cafe/Canteen,Anchor Inn,Salterforth Lane,Salterforth,Lancashire,BB18 5TT,Pendle,5,2026-11-26,FHRS,False,,,"Anchor Inn, Salterforth Lane, Salterforth, Lancashire, BB18 5TT"
+2026-12-02,2014813,The Grumpy Baker,Restaurant/Cafe/Canteen,,,,,,Pendle,5,2026-11-24,FHRS,False,,,
+2026-12-02,2020346,Trattoria 57,Restaurant/Cafe/Canteen,55 - 57 Gisburn Road,Barnoldswick,Lancashire,,BB18 5HB,Pendle,5,2026-11-26,FHRS,False,53.9200949,-2.191997,"55 - 57 Gisburn Road, Barnoldswick, Lancashire, BB18 5HB"
+2026-12-02,2020727,"Brew, Shaw",Restaurant/Cafe/Canteen,,53 Milnrow Road,Shaw,Oldham,OL2 8AL,Oldham,AwaitingInspection,,FHRS,False,53.5797797,-2.0921814,"53 Milnrow Road, Shaw, Oldham, OL2 8AL"
+2026-12-02,2020980,SushiDog Bluewater,Restaurant/Cafe/Canteen,Unit EVL02,Wintergarden,Bluewater,Greenhithe,DA9 9SF,Dartford,AwaitingInspection,,FHRS,False,51.439335,0.272489,"Unit EVL02, Wintergarden, Bluewater, Greenhithe, DA9 9SF"
+2026-12-02,2020873,Babi & Brew Play Cafe,Restaurant/Cafe/Canteen,,43 Church Road,Ton Pentre,Pentre,CF41 7EG,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,51.647023,-3.4888034,"43 Church Road, Ton Pentre, Pentre, CF41 7EG"
+2026-12-02,2020882,Starbucks,Restaurant/Cafe/Canteen,Sainsburys,Heol Y Pant,Talbot Green,Pontyclun,CF72 8FN,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,51.5323456,-3.3856665,"Sainsburys, Heol Y Pant, Talbot Green, Pontyclun, CF72 8FN"
+2026-12-02,2020880,Taste Cafe,Restaurant/Cafe/Canteen,Sainsbury's Brown Lennox Retail Park,Ynysangharad Road,Pontypridd,,CF37 4DA,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,51.6018482,-3.3322907,"Sainsbury's Brown Lennox Retail Park, Ynysangharad Road, Pontypridd, CF37 4DA"
+2026-12-02,2020881,The Badgers Try Line Cafe & Grill,Restaurant/Cafe/Canteen,Pontyclun Rugby Club,Llantrisant Road,Pontyclun,,CF72 9DQ,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,,,"Pontyclun Rugby Club, Llantrisant Road, Pontyclun, CF72 9DQ"
+2026-12-02,1611166,24 Shopping,Restaurant/Cafe/Canteen,4.2 Wembley Commercial Centre East Lane,,Wembley,Brent,HA9 7UR,Brent,4,2023-04-03,FHRS,False,51.5662349,-0.3049804,"4.2 Wembley Commercial Centre East Lane, Wembley, Brent, HA9 7UR"
+2026-12-02,1581231,24/7/Alcoholxpress- Global Patidar Ltd (Unit 3311),Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,4,2023-09-21,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,532786,8 till 6 Eagle Nursery,Restaurant/Cafe/Canteen,Woodheyes Hall Woodheyes Road,,London,Brent,NW10 9DB,Brent,5,2025-11-10,FHRS,False,,,"Woodheyes Hall Woodheyes Road, London, Brent, NW10 9DB"
+2026-12-02,533460,A Perfect Start (Redhot Dragon Ltd),Restaurant/Cafe/Canteen,St James C Of E Stanley Avenue,,Wembley,Brent,HA0 4JB,Brent,5,2026-06-15,FHRS,False,,,"St James C Of E Stanley Avenue, Wembley, Brent, HA0 4JB"
+2026-12-02,532589,Abbey Nursery School,Restaurant/Cafe/Canteen,Abbey Nursery School Daisley Hall Sneyd Road,,London,Brent,NW2 6AN,Brent,5,2025-09-02,FHRS,False,,,"Abbey Nursery School Daisley Hall Sneyd Road, London, Brent, NW2 6AN"
+2026-12-02,1802964,Adore Life,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-02-26,FHRS,False,,,
+2026-12-02,1648505,Albayt Bakery,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-02-17,FHRS,False,,,
+2026-12-02,1909473,Amaana Wellness,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-01-30,FHRS,False,,,
+2026-12-02,813670,Andrew Memorial Day Nursery,Restaurant/Cafe/Canteen,Willesden Seventh Day Adventist Church Glebe Road,,London,Brent,NW10 2JD,Brent,5,2025-10-07,FHRS,False,,,"Willesden Seventh Day Adventist Church Glebe Road, London, Brent, NW10 2JD"
+2026-12-02,1021656,Anuja's Bakehouse,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-05-17,FHRS,False,,,
+2026-12-02,1921697,Aroha Ayurveda,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,533653,Ashford Place,Restaurant/Cafe/Canteen,60 Ashford Road,,London,Brent,NW2 6TU,Brent,Exempt,,FHRS,False,51.5564626,-0.2189041,"60 Ashford Road, London, Brent, NW2 6TU"
+2026-12-02,2021073,Ashiq Foods Ltd,Restaurant/Cafe/Canteen,Unit 9 Wharfside Rosemont Road,,Wembley,Brent,HA0 4PE,Brent,AwaitingInspection,,FHRS,False,,,"Unit 9 Wharfside Rosemont Road, Wembley, Brent, HA0 4PE"
+2026-12-02,533196,Asian People's Disability Alliance Ltd,Restaurant/Cafe/Canteen,Asian Community Care Services Day Centre Alric Avenue,,London,Brent,NW10 8RA,Brent,Exempt,,FHRS,False,,,"Asian Community Care Services Day Centre Alric Avenue, London, Brent, NW10 8RA"
+2026-12-02,1704340,Asma Trade Limited (Unit H),Restaurant/Cafe/Canteen,New Wave House 4 Humber Road,,London,Brent,NW2 6DW,Brent,5,2024-02-28,FHRS,False,51.5655409,-0.2305103,"New Wave House 4 Humber Road, London, Brent, NW2 6DW"
+2026-12-02,1537524,Aunty Madge Caribbean Cuisine,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-11-26,FHRS,False,,,
+2026-12-02,1946152,Aureva Ritual Ltd,Restaurant/Cafe/Canteen,Unit 3 284 Water Road,,Wembley,Brent,HA0 1HX,Brent,5,2026-07-10,FHRS,False,,,"Unit 3 284 Water Road, Wembley, Brent, HA0 1HX"
+2026-12-02,1281705,Azizi Cuisine,Restaurant/Cafe/Canteen,,,,,,Brent,5,2020-10-05,FHRS,False,,,
+2026-12-02,917015,Babycakes,Restaurant/Cafe/Canteen,,,,,,Brent,5,2021-07-21,FHRS,False,,,
+2026-12-02,533174,BAPS Swaminarayan Sanstha,Restaurant/Cafe/Canteen,Baps Shri Swaminarayan Mandir Temple 1 Pramukh Swami Road,,London,Brent,NW10 8HW,Brent,Exempt,,FHRS,False,,,"Baps Shri Swaminarayan Mandir Temple 1 Pramukh Swami Road, London, Brent, NW10 8HW"
+2026-12-02,532443,Barnhill Pre School Playgroup,Restaurant/Cafe/Canteen,Barnhill Pre School Playgroup Poplar Grove Centre Poplar Grove,,Wembley,Brent,HA9 9DB,Brent,5,2026-07-16,FHRS,False,51.5628404,-0.2622555,"Barnhill Pre School Playgroup Poplar Grove Centre Poplar Grove, Wembley, Brent, HA9 9DB"
+2026-12-02,1292740,Batter & Icing Cake Studio,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-01-03,FHRS,False,,,
+2026-12-02,1560818,BaxterStorey - WEM Tower,Restaurant/Cafe/Canteen,G01 Wem Tower 1 Harrow Road,,Wembley,Brent,HA9 6FA,Brent,5,2025-11-04,FHRS,False,51.5446238,-0.2739828,"G01 Wem Tower 1 Harrow Road, Wembley, Brent, HA9 6FA"
+2026-12-02,1262101,Bhakti Dharma Centre,Restaurant/Cafe/Canteen,Kitchen Bhakti Dharma Centre 3 Deerhurst Road,,London,Brent,NW2 4DE,Brent,Exempt,,FHRS,False,51.5464642,-0.2148523,"Kitchen Bhakti Dharma Centre 3 Deerhurst Road, London, Brent, NW2 4DE"
+2026-12-02,679091,Biryani Addict,Restaurant/Cafe/Canteen,Unit 22 87 Ealing Road,,Wembley,Brent,HA0 4BD,Brent,AwaitingInspection,,FHRS,False,51.5467528,-0.2972377,"Unit 22 87 Ealing Road, Wembley, Brent, HA0 4BD"
+2026-12-02,533214,Blossom Patch Nursery,Restaurant/Cafe/Canteen,809A Harrow Road,,Wembley,Brent,HA0 2LP,Brent,5,2026-09-02,FHRS,False,51.5555714,-0.3182294,"809A Harrow Road, Wembley, Brent, HA0 2LP"
+2026-12-02,1408510,Blossoms Bakehouse,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-08-26,FHRS,False,,,
+2026-12-02,1913462,Blue Bim,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-09-03,FHRS,False,,,
+2026-12-02,533084,Bluebell Nursery,Restaurant/Cafe/Canteen,Bluebell Nursery 48 - 50 Carlyon Road,,Wembley,Brent,HA0 1JE,Brent,5,2026-04-13,FHRS,False,51.537951,-0.2936443,"Bluebell Nursery 48 - 50 Carlyon Road, Wembley, Brent, HA0 1JE"
+2026-12-02,1581237,Blukoo LTD,Restaurant/Cafe/Canteen,10 Kingsbury Trading Estate Church Lane,,London,Brent,NW9 8AU,Brent,5,2023-04-28,FHRS,False,,,"10 Kingsbury Trading Estate Church Lane, London, Brent, NW9 8AU"
+2026-12-02,1427148,Bobvin Foods,Restaurant/Cafe/Canteen,,,,,,Brent,5,2021-12-14,FHRS,False,,,
+2026-12-02,2021070,Bonbon Pottery,Restaurant/Cafe/Canteen,12 Wembley Park Boulevard,,Wembley,Brent,HA9 0HP,Brent,AwaitingInspection,,FHRS,False,,,"12 Wembley Park Boulevard, Wembley, Brent, HA9 0HP"
+2026-12-02,532010,Brent Mencap,Restaurant/Cafe/Canteen,379 - 381 High Road,,London,Brent,NW10 2JR,Brent,Exempt,,FHRS,False,,,"379 - 381 High Road, London, Brent, NW10 2JR"
+2026-12-02,1518889,Brent Sikh Centre,Restaurant/Cafe/Canteen,241 Stag Lane,,London,Brent,NW9 0EF,Brent,Exempt,,FHRS,False,51.5927336,-0.2642327,"241 Stag Lane, London, Brent, NW9 0EF"
+2026-12-02,533088,Bright Horizons Kenton Day Nursery & Preschool,Restaurant/Cafe/Canteen,Kenton Day Nursery 9 The Ridgeway,,Harrow,Brent,HA3 0LJ,Brent,5,2025-10-10,FHRS,False,,,"Kenton Day Nursery 9 The Ridgeway, Harrow, Brent, HA3 0LJ"
+2026-12-02,533094,Bright Horizons Nursery,Restaurant/Cafe/Canteen,Wembley Day Nursery And Pre School 95 Hirst Crescent,,Wembley,Brent,HA9 7HH,Brent,5,2025-09-02,FHRS,False,51.562348,-0.2967568,"Wembley Day Nursery And Pre School 95 Hirst Crescent, Wembley, Brent, HA9 7HH"
+2026-12-02,1596918,Bright Owls Nursery,Restaurant/Cafe/Canteen,Bright Owls Nursery Heather Park Community Centre Mount Pleasant,,Wembley,Brent,HA0 1SH,Brent,5,2025-05-02,FHRS,False,,,"Bright Owls Nursery Heather Park Community Centre Mount Pleasant, Wembley, Brent, HA0 1SH"
+2026-12-02,1000815,Bright Starz Day Nursery,Restaurant/Cafe/Canteen,R C Church Stafford Road,,London,Brent,NW6 5RS,Brent,5,2025-09-02,FHRS,False,,,"R C Church Stafford Road, London, Brent, NW6 5RS"
+2026-12-02,1806825,BrightStart ChildCare & Education,Restaurant/Cafe/Canteen,Brightstart Childcare & Education Kenton Methodist Old Church Hall Woodgrange Avenue,,Harrow,Brent,HA3 0XF,Brent,5,2025-04-23,FHRS,False,51.5857754,-0.3075151,"Brightstart Childcare & Education Kenton Methodist Old Church Hall Woodgrange Avenue, Harrow, Brent, HA3 0XF"
+2026-12-02,533176,BRONDESBURY BOWLING CLUB,Restaurant/Cafe/Canteen,Bowling Green Pavilions Chatsworth Road,,London,Brent,NW2 4BL,Brent,Exempt,,FHRS,False,,,"Bowling Green Pavilions Chatsworth Road, London, Brent, NW2 4BL"
+2026-12-02,1495915,Brondesbury Park Synagogue (inc. Nursery),Restaurant/Cafe/Canteen,143 Brondesbury Park,Brondesbury,London,Brent,NW2 5JL,Brent,5,2026-01-28,FHRS,False,,,"143 Brondesbury Park, Brondesbury, London, Brent, NW2 5JL"
+2026-12-02,532311,Bubbly Day Nursery,Restaurant/Cafe/Canteen,Bertie Road Resource Centre Bertie Road,,London,Brent,NW10 2LH,Brent,Exempt,,FHRS,False,,,"Bertie Road Resource Centre Bertie Road, London, Brent, NW10 2LH"
+2026-12-02,532491,Buckingham Montessori School Kitchen,Restaurant/Cafe/Canteen,Learning Tree Nursery School 309 Preston Road,,Harrow,Brent,HA3 0QQ,Brent,5,2025-03-03,FHRS,False,51.5744205,-0.294617,"Learning Tree Nursery School 309 Preston Road, Harrow, Brent, HA3 0QQ"
+2026-12-02,533052,Budding Learners Montessori Nursery,Restaurant/Cafe/Canteen,Jennings Hall Slough Lane,,London,Brent,NW9 8QG,Brent,5,2025-09-08,FHRS,False,51.5782576,-0.2655784,"Jennings Hall Slough Lane, London, Brent, NW9 8QG"
+2026-12-02,2021099,Bun Burger Club / House of Biryani,Restaurant/Cafe/Canteen,24 Cromwell Court Ealing Road,,Wembley,Brent,HA0 1JX,Brent,AwaitingInspection,,FHRS,False,,,"24 Cromwell Court Ealing Road, Wembley, Brent, HA0 1JX"
+2026-12-02,1246622,Busy Bees at Harlesden,Restaurant/Cafe/Canteen,Treetops Nursery 59A Longstone Avenue,,London,Brent,NW10 3UN,Brent,5,2026-04-27,FHRS,False,,,"Treetops Nursery 59A Longstone Avenue, London, Brent, NW10 3UN"
+2026-12-02,532655,Busy Bees at Kilburn (Happy Child Day Nursery),Restaurant/Cafe/Canteen,Happy Child Day Nursery 2 Victoria Road,,London,Brent,NW6 6QG,Brent,5,2025-04-08,FHRS,False,,,"Happy Child Day Nursery 2 Victoria Road, London, Brent, NW6 6QG"
+2026-12-02,1659881,Buxlow Preparatory School,Restaurant/Cafe/Canteen,Buxlow Preparatory School 5 - 6 Castleton Gardens,,Wembley,Brent,HA9 7QJ,Brent,5,2025-05-20,FHRS,False,51.5616752,-0.2962481,"Buxlow Preparatory School 5 - 6 Castleton Gardens, Wembley, Brent, HA9 7QJ"
+2026-12-02,1215530,Cake Fairy Heaven,Restaurant/Cafe/Canteen,,,,,,Brent,5,2020-03-06,FHRS,False,,,
+2026-12-02,1095489,Cakes 2 Taste,Restaurant/Cafe/Canteen,,,,,,Brent,4,2019-01-22,FHRS,False,,,
+2026-12-02,930161,Cakes by Pooja,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-10-24,FHRS,False,,,
+2026-12-02,1596912,Candy n Choc,Restaurant/Cafe/Canteen,Suite 7 Continental House 497 Sunleigh Road,,Wembley,Brent,HA0 4LY,Brent,4,2024-04-16,FHRS,False,51.5392233,-0.2951829,"Suite 7 Continental House 497 Sunleigh Road, Wembley, Brent, HA0 4LY"
+2026-12-02,1726083,Canopy Children's Nursery,Restaurant/Cafe/Canteen,1 Walters Walk,,Wembley,Brent,HA9 0LZ,Brent,5,2025-10-03,FHRS,False,51.5581662,-0.2782453,"1 Walters Walk, Wembley, Brent, HA9 0LZ"
+2026-12-02,1689401,Catch & Counter Boxing,Restaurant/Cafe/Canteen,333 Athlon Road,,Wembley,Brent,HA0 1EF,Brent,Exempt,,FHRS,False,,,"333 Athlon Road, Wembley, Brent, HA0 1EF"
+2026-12-02,2021050,CAVA Centre of Excellence,Restaurant/Cafe/Canteen,26 Manor Park Road,,London,Brent,NW10 4JJ,Brent,AwaitingInspection,,FHRS,False,51.5366199,-0.2454322,"26 Manor Park Road, London, Brent, NW10 4JJ"
+2026-12-02,532264,CENTURY BOWLING & SOCIAL CLUB,Restaurant/Cafe/Canteen,Century Bowling & Social Club Logan Road,,Wembley,Brent,HA9 8PY,Brent,5,2024-12-03,FHRS,False,,,"Century Bowling & Social Club Logan Road, Wembley, Brent, HA9 8PY"
+2026-12-02,2021044,Chaiiwaryaa,Restaurant/Cafe/Canteen,128 High Street,,London,Brent,NW10 4SP,Brent,AwaitingInspection,,FHRS,False,,,"128 High Street, London, Brent, NW10 4SP"
+2026-12-02,2021047,Chicken Hub,Restaurant/Cafe/Canteen,103 Kenton Road,,Harrow,Brent,HA3 0AN,Brent,AwaitingInspection,,FHRS,True,,,"103 Kenton Road, Harrow, Brent, HA3 0AN"
+2026-12-02,626649,Childminder,Restaurant/Cafe/Canteen,10 Lancelot Avenue,,Wembley,Brent,HA0 2BB,Brent,Exempt,,FHRS,False,,,"10 Lancelot Avenue, Wembley, Brent, HA0 2BB"
+2026-12-02,533488,Childminder,Restaurant/Cafe/Canteen,351 Kenton Road,,Harrow,Brent,HA3 0XS,Brent,Exempt,,FHRS,False,51.5867232,-0.3052713,"351 Kenton Road, Harrow, Brent, HA3 0XS"
+2026-12-02,626641,Childminder,Restaurant/Cafe/Canteen,36 Selsdon Road,,London,Brent,NW2 7NE,Brent,Exempt,,FHRS,False,,,"36 Selsdon Road, London, Brent, NW2 7NE"
+2026-12-02,626644,Childminder,Restaurant/Cafe/Canteen,55B Wakeman Road,,London,Brent,NW10 5BJ,Brent,Exempt,,FHRS,False,51.5307719,-0.2195756,"55B Wakeman Road, London, Brent, NW10 5BJ"
+2026-12-02,626648,Childminder,Restaurant/Cafe/Canteen,7 Worcester Close,,London,Brent,NW2 6YQ,Brent,Exempt,,FHRS,False,,,"7 Worcester Close, London, Brent, NW2 6YQ"
+2026-12-02,533486,Childminder,Restaurant/Cafe/Canteen,70 Woodheyes Road,,London,Brent,NW10 9DB,Brent,Exempt,,FHRS,False,,,"70 Woodheyes Road, London, Brent, NW10 9DB"
+2026-12-02,533164,Childminder,Restaurant/Cafe/Canteen,,,,,,Brent,4,2020-01-10,FHRS,False,,,
+2026-12-02,1278499,Childminder,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-11-19,FHRS,False,,,
+2026-12-02,533500,Childminding Services,Restaurant/Cafe/Canteen,25 Gibbons Road,,London,Brent,NW10 9BR,Brent,Exempt,,FHRS,False,51.5467013,-0.255746,"25 Gibbons Road, London, Brent, NW10 9BR"
+2026-12-02,2021058,Chopstix Noodle Bar,Restaurant/Cafe/Canteen,486 High Road,,Wembley,Brent,HA9 7BH,Brent,AwaitingInspection,,FHRS,False,51.5533464,-0.2949001,"486 High Road, Wembley, Brent, HA9 7BH"
+2026-12-02,533424,Christchurch Kindergarden@Ascension,Restaurant/Cafe/Canteen,Church Of The Ascension The Avenue,,Wembley,Brent,HA9 9QL,Brent,5,2025-06-09,FHRS,False,,,"Church Of The Ascension The Avenue, Wembley, Brent, HA9 9QL"
+2026-12-02,533235,CNWL Kingswood Centre,Restaurant/Cafe/Canteen,New Kingsbury Hospital Honeypot Lane,,London,Brent,NW9 9QY,Brent,5,2025-11-21,FHRS,False,51.5905708,-0.2816828,"New Kingsbury Hospital Honeypot Lane, London, Brent, NW9 9QY"
+2026-12-02,626656,Coastal Cuisine,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-07-09,FHRS,False,,,
+2026-12-02,533336,COLES GREEN TENNIS CLUB,Restaurant/Cafe/Canteen,Coles Green Tennis Club Coles Green Road,,London,Brent,NW2 7HR,Brent,Exempt,,FHRS,False,51.5634803,-0.2316147,"Coles Green Tennis Club Coles Green Road, London, Brent, NW2 7HR"
+2026-12-02,1687337,Cooking Pan n Heat,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-05-22,FHRS,False,,,
+2026-12-02,1394217,Cox Catering,Restaurant/Cafe/Canteen,,,,,,Brent,4,2024-08-05,FHRS,False,,,
+2026-12-02,1770136,C's Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-05-22,FHRS,False,,,
+2026-12-02,2021069,Cusina Ko,Restaurant/Cafe/Canteen,12 Willesden Lane,Kilburn,London,Brent,NW6 7SR,Brent,AwaitingInspection,,FHRS,False,51.5417339,-0.198958,"12 Willesden Lane, Kilburn, London, Brent, NW6 7SR"
+2026-12-02,1659882,Cute Little Angels,Restaurant/Cafe/Canteen,Cute Little Angels 65 Craven Park Road,,London,Brent,NW10 8SH,Brent,5,2026-01-29,FHRS,False,51.5391815,-0.2519816,"Cute Little Angels 65 Craven Park Road, London, Brent, NW10 8SH"
+2026-12-02,532924,Dakshas Catering Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-05-30,FHRS,False,,,
+2026-12-02,1095505,DANUBE MH LTD,Restaurant/Cafe/Canteen,,,,,,Brent,4,2020-11-25,FHRS,False,,,
+2026-12-02,1881822,Dee Chiffon,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-10-06,FHRS,False,,,
+2026-12-02,960070,Den Bake Shop,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-09-11,FHRS,False,,,
+2026-12-02,1316573,Desi Fry n Tadka,Restaurant/Cafe/Canteen,,,,,,Brent,4,2021-01-22,FHRS,False,,,
+2026-12-02,1057132,Destiny House International,Restaurant/Cafe/Canteen,The Hub 6 Hillside,Stonebridge,London,Brent,NW10 8BN,Brent,5,2022-05-11,FHRS,False,51.5415065,-0.2607903,"The Hub 6 Hillside, Stonebridge, London, Brent, NW10 8BN"
+2026-12-02,1603422,DEUKES (Unit 3301),Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,5,2023-09-18,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,1084528,Dil Fruit & Veg,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-08-04,FHRS,False,,,
+2026-12-02,1581234,DIY & Home Ltd,Restaurant/Cafe/Canteen,4 Kingsbury Trading Estate Church Lane,,London,Brent,NW9 8AU,Brent,5,2025-09-23,FHRS,False,,,"4 Kingsbury Trading Estate Church Lane, London, Brent, NW9 8AU"
+2026-12-02,1619678,Drinks2U Ltd (Unit 2906),Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,AwaitingInspection,,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,1753667,DS Corporation Ltd,Restaurant/Cafe/Canteen,Unit 1 Stanley House Stanley Avenue,,Wembley,Brent,HA0 4JB,Brent,4,2024-08-19,FHRS,False,51.5427391,-0.2951668,"Unit 1 Stanley House Stanley Avenue, Wembley, Brent, HA0 4JB"
+2026-12-02,2021038,Dual Arts Fusion,Restaurant/Cafe/Canteen,Unit 1 Welford Centre 113 Chalkhill Road,,Wembley,Brent,HA9 9FX,Brent,AwaitingInspection,,FHRS,False,51.5638961,-0.2765283,"Unit 1 Welford Centre 113 Chalkhill Road, Wembley, Brent, HA9 9FX"
+2026-12-02,1515963,Dumplin' King,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-03-10,FHRS,False,,,
+2026-12-02,533568,Eelaptheeswarar Aalayam,Restaurant/Cafe/Canteen,Ground Floor Pavitt Hall Union Road,,Wembley,Brent,HA0 4AU,Brent,Exempt,,FHRS,False,51.5501968,-0.2978447,"Ground Floor Pavitt Hall Union Road, Wembley, Brent, HA0 4AU"
+2026-12-02,813675,Eggless Cake Delights,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-09-05,FHRS,False,,,
+2026-12-02,532318,Elders Voice-Community Centre,Restaurant/Cafe/Canteen,181 Mortimer Road,,London,Brent,NW10 5TN,Brent,Exempt,,FHRS,False,,,"181 Mortimer Road, London, Brent, NW10 5TN"
+2026-12-02,1593488,Eliana Bilingual Nursery,Restaurant/Cafe/Canteen,Unit 1 10 Park Lane,,Wembley,Brent,HA9 7RP,Brent,5,2026-05-15,FHRS,False,,,"Unit 1 10 Park Lane, Wembley, Brent, HA9 7RP"
+2026-12-02,532080,Elmwood Tennis Club,Restaurant/Cafe/Canteen,Elmwood Tennis Club Pavilion Holland Road,,London,Brent,NW10 5AJ,Brent,Exempt,,FHRS,False,,,"Elmwood Tennis Club Pavilion Holland Road, London, Brent, NW10 5AJ"
+2026-12-02,1708070,Enchanted Lands Day Nursery,Restaurant/Cafe/Canteen,White Cross Hall Winchester Avenue,Kingsbury,London,Brent,NW9 9TA,Brent,5,2025-11-24,FHRS,False,,,"White Cross Hall Winchester Avenue, Kingsbury, London, Brent, NW9 9TA"
+2026-12-02,533150,Excelsior Nursery,Restaurant/Cafe/Canteen,Christchurch Nursery St Albans Road,,London,Brent,NW10 8UG,Brent,5,2026-02-05,FHRS,False,,,"Christchurch Nursery St Albans Road, London, Brent, NW10 8UG"
+2026-12-02,1687343,Fab Fairies & Wicked Tarts,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-05-07,FHRS,False,,,
+2026-12-02,531814,Fairview Club,Restaurant/Cafe/Canteen,595 Harrow Road,,Wembley,Brent,HA0 2EF,Brent,Exempt,,FHRS,False,51.5517078,-0.3046975,"595 Harrow Road, Wembley, Brent, HA0 2EF"
+2026-12-02,532530,Family & Wellbeing Centre,Restaurant/Cafe/Canteen,St Raphael's Intergenerational & Children's Centre Rainborough Close,,London,Brent,NW10 0TS,Brent,Exempt,,FHRS,False,,,"St Raphael's Intergenerational & Children's Centre Rainborough Close, London, Brent, NW10 0TS"
+2026-12-02,533075,Fawood Children Centre,Restaurant/Cafe/Canteen,Fawood Children's Centre 35 Fawood Avenue,,London,Brent,NW10 8DX,Brent,Exempt,,FHRS,False,,,"Fawood Children's Centre 35 Fawood Avenue, London, Brent, NW10 8DX"
+2026-12-02,1651819,Fede Pastry Kitchen/Ventra Pastry Chef,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-01-12,FHRS,False,,,
+2026-12-02,1498470,First Steps AS Ltd,Restaurant/Cafe/Canteen,First Step Nursery 15 Sudbury Hill Close,,Wembley,Brent,HA0 2QR,Brent,5,2025-09-29,FHRS,False,,,"First Step Nursery 15 Sudbury Hill Close, Wembley, Brent, HA0 2QR"
+2026-12-02,533247,First Steps Day Centre,Restaurant/Cafe/Canteen,First Steps Day Care Chandos Lodge Stag Lane,,London,Brent,NW9 0EF,Brent,5,2024-10-10,FHRS,False,,,"First Steps Day Care Chandos Lodge Stag Lane, London, Brent, NW9 0EF"
+2026-12-02,1587065,First Steps to Learning-Preston Multicultural Nursery School,Restaurant/Cafe/Canteen,St Erconwalds Church Carlton Avenue East,,Wembley,Brent,HA9 8NB,Brent,5,2026-08-20,FHRS,False,,,"St Erconwalds Church Carlton Avenue East, Wembley, Brent, HA9 8NB"
+2026-12-02,2021066,flame fish grill,Restaurant/Cafe/Canteen,255 Edgware Road,,London,Brent,NW9 6LU,Brent,5,2026-11-11,FHRS,False,51.5885753,-0.2530443,"255 Edgware Road, London, Brent, NW9 6LU"
+2026-12-02,1734504,Formulation Excellence (Unit 8 & 42),Restaurant/Cafe/Canteen,Unit 42 284 Water Road,,Wembley,Brent,HA0 1HX,Brent,5,2024-06-06,FHRS,False,51.5401435,-0.2885872,"Unit 42 284 Water Road, Wembley, Brent, HA0 1HX"
+2026-12-02,1921703,Fresh Fusion Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-05-01,FHRS,False,,,
+2026-12-02,1593490,Future Stars Nursery,Restaurant/Cafe/Canteen,157 Preston Road,,Wembley,Brent,HA9 8NQ,Brent,5,2026-01-26,FHRS,False,51.5692478,-0.2950849,"157 Preston Road, Wembley, Brent, HA9 8NQ"
+2026-12-02,1639469,Good Space Shop,Restaurant/Cafe/Canteen,4 - 4A Lonsdale Road,,London,Brent,NW6 6RD,Brent,5,2023-07-18,FHRS,False,51.5376018,-0.2027694,"4 - 4A Lonsdale Road, London, Brent, NW6 6RD"
+2026-12-02,988727,Goodness Gracious Feast,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-02-18,FHRS,False,,,
+2026-12-02,1587063,Gopuff,Restaurant/Cafe/Canteen,5 Brent Trade Park North Circular Road,Stonebridge,London,Brent,NW10 0JF,Brent,5,2023-09-11,FHRS,False,51.5536736,-0.2539994,"5 Brent Trade Park North Circular Road, Stonebridge, London, Brent, NW10 0JF"
+2026-12-02,1021694,Granville Plus Childrens & Nursery School,Restaurant/Cafe/Canteen,Nursery Granville Centre Granville Road,,London,Brent,NW6 5RA,Brent,5,2024-11-13,FHRS,False,51.5327632,-0.1974523,"Nursery Granville Centre Granville Road, London, Brent, NW6 5RA"
+2026-12-02,1758831,GREEN BEARS NUTRITION LTD,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,2021072,Groupon Enterprise Limit TA Namaste Wembley,Restaurant/Cafe/Canteen,549 High Road,,Wembley,Brent,HA0 2DJ,Brent,5,2026-09-16,FHRS,False,51.5519562,-0.3001158,"549 High Road, Wembley, Brent, HA0 2DJ"
+2026-12-02,1540670,Guriyas Gurr,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-09-18,FHRS,False,,,
+2026-12-02,1730570,Guster Cakery,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-06-07,FHRS,False,,,
+2026-12-02,533049,"Happy Days Pre School Playgroup,",Restaurant/Cafe/Canteen,Happy Days Pre School St Cuthberts Church Hall Carlton Avenue West,,Wembley,Brent,HA0 3QY,Brent,5,2025-12-01,FHRS,False,51.5693051,-0.3208977,"Happy Days Pre School St Cuthberts Church Hall Carlton Avenue West, Wembley, Brent, HA0 3QY"
+2026-12-02,930160,Happy Hands Montessori Nursery,Restaurant/Cafe/Canteen,Happy Hands Montessori Nursery South Hampstead Cricket Club Pavilion Milverton Road,,London,Brent,NW6 7AR,Brent,2,2026-07-08,FHRS,False,51.5434033,-0.2211446,"Happy Hands Montessori Nursery South Hampstead Cricket Club Pavilion Milverton Road, London, Brent, NW6 7AR"
+2026-12-02,532331,Happy Hands Montessori Nursery,Restaurant/Cafe/Canteen,Happy Hands Montessori Nursery St Mary's Parish Centre 75 Neasden Lane,,London,Brent,NW10 2TS,Brent,5,2025-09-16,FHRS,False,,,"Happy Hands Montessori Nursery St Mary's Parish Centre 75 Neasden Lane, London, Brent, NW10 2TS"
+2026-12-02,533404,Happy Stars Day Nursery Ltd,Restaurant/Cafe/Canteen,St Andrews Parish Centre 2 St Andrews Road,,London,Brent,NW10 2QS,Brent,5,2026-02-13,FHRS,False,51.5467715,-0.231585,"St Andrews Parish Centre 2 St Andrews Road, London, Brent, NW10 2QS"
+2026-12-02,532978,Harlesden Baptist Church,Restaurant/Cafe/Canteen,Harlesden Baptist Church 27 Acton Lane,,London,Brent,NW10 8UX,Brent,Exempt,,FHRS,False,51.5355351,-0.2510831,"Harlesden Baptist Church 27 Acton Lane, London, Brent, NW10 8UX"
+2026-12-02,533035,Harmony Montessori Nursery,Restaurant/Cafe/Canteen,Harmony Montessori Nursery Preston Park Pavilion Montpelier Rise,,Wembley,Brent,HA9 8RG,Brent,5,2025-10-22,FHRS,False,51.5712631,-0.303841,"Harmony Montessori Nursery Preston Park Pavilion Montpelier Rise, Wembley, Brent, HA9 8RG"
+2026-12-02,532388,Harrow District Masonic Centre,Restaurant/Cafe/Canteen,Harrow District Masonic Centre Northwick Circle,,Harrow,Brent,HA3 0EL,Brent,Exempt,,FHRS,False,51.5819036,-0.3102716,"Harrow District Masonic Centre Northwick Circle, Harrow, Brent, HA3 0EL"
+2026-12-02,1596919,HEENAS VEGETARIAN,Restaurant/Cafe/Canteen,,,,,,Brent,4,2023-09-15,FHRS,False,,,
+2026-12-02,532644,Hendon FC,Restaurant/Cafe/Canteen,Kingsbury Town F C Townsend Lane,,London,Brent,NW9 7NE,Brent,Exempt,,FHRS,False,,,"Kingsbury Town F C Townsend Lane, London, Brent, NW9 7NE"
+2026-12-02,532441,Hephzibah Day Nursery,Restaurant/Cafe/Canteen,161 Pitfield Way,,London,Brent,NW10 0UW,Brent,5,2026-07-15,FHRS,False,,,"161 Pitfield Way, London, Brent, NW10 0UW"
+2026-12-02,1492303,Hillman Whole Foods,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-04-01,FHRS,False,,,
+2026-12-02,1700013,HomeMade Cakery,Restaurant/Cafe/Canteen,,,,,,Brent,3,2024-02-23,FHRS,False,,,
+2026-12-02,1627583,Hopscotch Under Fives Ltd,Restaurant/Cafe/Canteen,Hopscotch Nursery Winkworth Hall 215 Chevening Road,,London,Brent,NW6 6DT,Brent,5,2026-02-24,FHRS,False,,,"Hopscotch Nursery Winkworth Hall 215 Chevening Road, London, Brent, NW6 6DT"
+2026-12-02,533288,Hospital Kitchen & Centrral Station Restaurant- Compass Gp.,Restaurant/Cafe/Canteen,Central Middlesex Hospital Acton Lane,,London,Brent,NW10 7NS,Brent,5,2026-04-27,FHRS,False,51.5309378,-0.2691374,"Central Middlesex Hospital Acton Lane, London, Brent, NW10 7NS"
+2026-12-02,1683642,Hot Belly Pickles,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-06-01,FHRS,False,,,
+2026-12-02,1789012,Ibrozainab Global Limited,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-03-27,FHRS,False,,,
+2026-12-02,1551523,Ice Suprize Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-02-21,FHRS,False,,,
+2026-12-02,1795620,Imaan Natural Honey,Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,AwaitingInspection,,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,1845623,Infin8 Brands UK EU LTD,Restaurant/Cafe/Canteen,Unit T 272 Abbeydale Road,,Wembley,Brent,HA0 1TW,Brent,4,2025-11-05,FHRS,False,51.5398372,-0.2866953,"Unit T 272 Abbeydale Road, Wembley, Brent, HA0 1TW"
+2026-12-02,960082,Italian Secret / 2 Full (Unit 101),Restaurant/Cafe/Canteen,14 Cumberland Avenue,,London,Brent,NW10 7QL,Brent,5,2026-04-13,FHRS,False,51.5300797,-0.2731491,"14 Cumberland Avenue, London, Brent, NW10 7QL"
+2026-12-02,1377466,Its Uniique Events,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-09-21,FHRS,False,,,
+2026-12-02,1171279,J P Caterers / j p tadka,Restaurant/Cafe/Canteen,,,,,,Brent,4,2021-01-22,FHRS,False,,,
+2026-12-02,1730355,J&B Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,3,2025-03-11,FHRS,False,,,
+2026-12-02,532856,Jag,Restaurant/Cafe/Canteen,Salusbury Out Of School Hours Club Salusbury Primary School Salusbury Road,,London,Brent,NW6 6RG,Brent,5,2026-03-24,FHRS,False,51.5369134,-0.2053776,"Salusbury Out Of School Hours Club Salusbury Primary School Salusbury Road, London, Brent, NW6 6RG"
+2026-12-02,869562,Jags Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,4,2018-10-25,FHRS,False,,,
+2026-12-02,532773,Jelli Tots Nursery,Restaurant/Cafe/Canteen,Jellitots Nursery Christchurch Hall Willesden Lane,Kilburn,London,Brent,NW6 7BJ,Brent,5,2026-02-04,FHRS,False,,,"Jellitots Nursery Christchurch Hall Willesden Lane, Kilburn, London, Brent, NW6 7BJ"
+2026-12-02,533489,Jennys Childcare Services,Restaurant/Cafe/Canteen,32 Blockley Road,,Wembley,Brent,HA0 3LR,Brent,Exempt,,FHRS,False,51.5654972,-0.3130734,"32 Blockley Road, Wembley, Brent, HA0 3LR"
+2026-12-02,1802965,JF Wholesale,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,960081,Jilly's Cupcake,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-11-20,FHRS,False,,,
+2026-12-02,1758828,Jivita Ayurveda,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-12-30,FHRS,False,,,
+2026-12-02,1687341,Josh Cooks,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-03-24,FHRS,False,,,
+2026-12-02,1957971,Joy Express - JD.com International UK Ltd,Restaurant/Cafe/Canteen,2 - 3 Artesian Close,,London,Brent,NW10 8RW,Brent,5,2026-06-25,FHRS,False,,,"2 - 3 Artesian Close, London, Brent, NW10 8RW"
+2026-12-02,813628,Juice Junkiez,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-01-29,FHRS,False,,,
+2026-12-02,710605,Kadiris of Hendon,Restaurant/Cafe/Canteen,,,,,,Brent,5,2019-07-10,FHRS,False,,,
+2026-12-02,1502190,Kalypso Finest,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-09-30,FHRS,False,,,
+2026-12-02,2021041,Kappuccino,Restaurant/Cafe/Canteen,194 Preston Road,,Wembley,Brent,HA9 8PA,Brent,5,2026-09-08,FHRS,False,51.5703279,-0.2945394,"194 Preston Road, Wembley, Brent, HA9 8PA"
+2026-12-02,945782,Karen Harris Catering,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-06-26,FHRS,False,,,
+2026-12-02,532317,Kensal Green Under 5's Group,Restaurant/Cafe/Canteen,Kensal Greens Under Fives Group 130 Mortimer Road,,London,Brent,NW10 5SN,Brent,5,2025-03-24,FHRS,False,51.5312088,-0.2234802,"Kensal Greens Under Fives Group 130 Mortimer Road, London, Brent, NW10 5SN"
+2026-12-02,533132,Kensal Rise Constitutional Club,Restaurant/Cafe/Canteen,194A Chamberlayne Road,,London,Brent,NW10 3JU,Brent,Exempt,,FHRS,False,51.5376716,-0.2226948,"194A Chamberlayne Road, London, Brent, NW10 3JU"
+2026-12-02,1296257,Kensal Sugar Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,5,2021-06-10,FHRS,False,,,
+2026-12-02,1935014,Kenton United Synagogue - Kitchen,Restaurant/Cafe/Canteen,119 Shaftesbury Avenue,,Harrow,Brent,HA3 0RD,Brent,5,2026-02-05,FHRS,False,,,"119 Shaftesbury Avenue, Harrow, Brent, HA3 0RD"
+2026-12-02,813645,KF PASTRY TRADITIONAL LTD,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-06-09,FHRS,False,,,
+2026-12-02,1171287,Kidz 1st Nursery,Restaurant/Cafe/Canteen,Ground Floor Kassinga House 37 Winchelsea Road,,London,Brent,NW10 8UN,Brent,5,2026-02-11,FHRS,False,51.5379169,-0.2570482,"Ground Floor Kassinga House 37 Winchelsea Road, London, Brent, NW10 8UN"
+2026-12-02,532963,Kilburn Christian Fellowship,Restaurant/Cafe/Canteen,Kilburn Evangelical Church 2 Aldershot Road,,London,Brent,NW6 7LG,Brent,Exempt,,FHRS,False,51.540772,-0.2001496,"Kilburn Evangelical Church 2 Aldershot Road, London, Brent, NW6 7LG"
+2026-12-02,531749,Kings Hall Community Centre,Restaurant/Cafe/Canteen,Kings Hall Community Centre 155 Harlesden Road,,London,Brent,NW10 2BS,Brent,Exempt,,FHRS,False,51.5446641,-0.2343636,"Kings Hall Community Centre 155 Harlesden Road, London, Brent, NW10 2BS"
+2026-12-02,532633,Kingsbury Services Club,Restaurant/Cafe/Canteen,Kingsbury Service Club 247 Stag Lane,,London,Brent,NW9 0EF,Brent,Exempt,,FHRS,False,51.5921613,-0.265063,"Kingsbury Service Club 247 Stag Lane, London, Brent, NW9 0EF"
+2026-12-02,1746142,Kulkumry Coffee: The Blesséd Brew,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,532305,L N E R Sports and Social Club,Restaurant/Cafe/Canteen,L N E R Club Rear Of 134 Maybank Avenue,,Wembley,Brent,HA0 2TE,Brent,Exempt,,FHRS,False,51.5550177,-0.3235294,"L N E R Club Rear Of 134 Maybank Avenue, Wembley, Brent, HA0 2TE"
+2026-12-02,1401117,La Cucina di Silvia-Cooking For The Soul,Restaurant/Cafe/Canteen,,,,,,Brent,5,2021-11-23,FHRS,False,,,
+2026-12-02,1894957,La Petite Nursery,Restaurant/Cafe/Canteen,12 Cambridge Gardens,,London,Brent,NW6 5AY,Brent,5,2025-11-25,FHRS,False,51.534645,-0.1935137,"12 Cambridge Gardens, London, Brent, NW6 5AY"
+2026-12-02,1687335,Learie Constantine Centre,Restaurant/Cafe/Canteen,Learie Constantine Centre 145 Villiers Road,,London,Brent,NW2 5QB,Brent,Exempt,,FHRS,False,,,"Learie Constantine Centre 145 Villiers Road, London, Brent, NW2 5QB"
+2026-12-02,905524,Learning Stars Montessori Children's House,Restaurant/Cafe/Canteen,Learning Stars Montessori Childrens House 85 Wembley Park Drive,,Wembley,Brent,HA9 8HE,Brent,5,2026-04-13,FHRS,False,51.5619878,-0.284377,"Learning Stars Montessori Childrens House 85 Wembley Park Drive, Wembley, Brent, HA9 8HE"
+2026-12-02,532658,Legionnaire Club,Restaurant/Cafe/Canteen,Legionnaire Club 206 Villiers Road,,London,Brent,NW2 5PU,Brent,Exempt,,FHRS,False,51.5503315,-0.2398848,"Legionnaire Club 206 Villiers Road, London, Brent, NW2 5PU"
+2026-12-02,533398,Little Aisha Nursery,Restaurant/Cafe/Canteen,St Patricks Social Club Hardie Close,,London,Brent,NW10 0UH,Brent,5,2026-04-30,FHRS,False,51.5533628,-0.2622852,"St Patricks Social Club Hardie Close, London, Brent, NW10 0UH"
+2026-12-02,532026,Little Angels Nursery,Restaurant/Cafe/Canteen,Little Angels Methodist Church High Street,,London,Brent,NW10 4NE,Brent,5,2026-04-15,FHRS,False,,,"Little Angels Methodist Church High Street, London, Brent, NW10 4NE"
+2026-12-02,531854,Little Explorer's Nursery,Restaurant/Cafe/Canteen,Little Explorers Nursery Kingsbury Scout Hut 24 Hay Lane,,London,Brent,NW9 0NG,Brent,5,2025-10-03,FHRS,False,,,"Little Explorers Nursery Kingsbury Scout Hut 24 Hay Lane, London, Brent, NW9 0NG"
+2026-12-02,2021087,Little Haven,Restaurant/Cafe/Canteen,117 High Road,,London,Brent,NW10 2SL,Brent,AwaitingInspection,,FHRS,False,51.5468775,-0.2302684,"117 High Road, London, Brent, NW10 2SL"
+2026-12-02,1278496,Little Kittens,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-01-14,FHRS,False,,,
+2026-12-02,1381642,Little Smile Nursery,Restaurant/Cafe/Canteen,Little Smiles 17 Oakington Manor Drive,,Wembley,Brent,HA9 6LU,Brent,5,2025-09-01,FHRS,False,51.5536959,-0.284934,"Little Smiles 17 Oakington Manor Drive, Wembley, Brent, HA9 6LU"
+2026-12-02,1656269,"Little Tigers, Little Nursery Group",Restaurant/Cafe/Canteen,Nursery 8 Lakeside Drive,,London,Brent,NW10 7GS,Brent,5,2026-08-20,FHRS,False,51.5302441,-0.2825142,"Nursery 8 Lakeside Drive, London, Brent, NW10 7GS"
+2026-12-02,533561,Little Vines Day Nursery,Restaurant/Cafe/Canteen,Alpha And Omega Day Nursery 50 Church Road,,London,Brent,NW10 9PY,Brent,5,2025-09-16,FHRS,False,51.5434904,-0.2532874,"Alpha And Omega Day Nursery 50 Church Road, London, Brent, NW10 9PY"
+2026-12-02,905513,Little Xplorers Day Nursery Limited,Restaurant/Cafe/Canteen,Coach House Kingsbury Road,,London,Brent,NW9 9HA,Brent,5,2025-11-03,FHRS,False,,,"Coach House Kingsbury Road, London, Brent, NW9 9HA"
+2026-12-02,1890200,Living Spring Montessori Nursery Kitchen,Restaurant/Cafe/Canteen,Living Spring Montessori Nursery St Michaels Church Hall St Michaels Road,,London,Brent,NW2 6XG,Brent,5,2025-10-14,FHRS,False,51.5584515,-0.2255346,"Living Spring Montessori Nursery St Michaels Church Hall St Michaels Road, London, Brent, NW2 6XG"
+2026-12-02,2021082,London Health Supplies/Naba Enterprises,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,532906,London Road Nursery,Restaurant/Cafe/Canteen,London Road Nursery Patidar House 22 London Road,,Wembley,Brent,HA9 7EX,Brent,5,2025-04-22,FHRS,False,51.5522955,-0.2949826,"London Road Nursery Patidar House 22 London Road, Wembley, Brent, HA9 7EX"
+2026-12-02,1718315,Lonsdale Medical Centre,Restaurant/Cafe/Canteen,24 Lonsdale Road,,London,Brent,NW6 6RR,Brent,Exempt,,FHRS,False,,,"24 Lonsdale Road, London, Brent, NW6 6RR"
+2026-12-02,1718309,Lucky Star Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-05-30,FHRS,False,,,
+2026-12-02,653441,Lyon Park Nursery Kitchen,Restaurant/Cafe/Canteen,Nursery Lyon Park School Vincent Road,,Wembley,Brent,HA0 1SH,Brent,5,2024-05-22,FHRS,False,51.5434344,-0.2879445,"Nursery Lyon Park School Vincent Road, Wembley, Brent, HA0 1SH"
+2026-12-02,2021036,Macaroni Penguin,Restaurant/Cafe/Canteen,3 Wellers Way,,Wembley,Brent,HA9 0UH,Brent,AwaitingInspection,,FHRS,False,51.560551,-0.2808243,"3 Wellers Way, Wembley, Brent, HA9 0UH"
+2026-12-02,626591,Main Kitchen-Trust and The Wellspring Restaurant- Compass Gp,Restaurant/Cafe/Canteen,Northwick Park Hospital Watford Road,,Harrow,Brent,HA1 3UJ,Brent,5,2025-11-07,FHRS,False,,,"Northwick Park Hospital Watford Road, Harrow, Brent, HA1 3UJ"
+2026-12-02,1008104,Mamma Jenny's Food Services,Restaurant/Cafe/Canteen,,,,,,Brent,4,2019-11-22,FHRS,False,,,
+2026-12-02,960064,Manjus,Restaurant/Cafe/Canteen,,,,,,Brent,5,2020-08-26,FHRS,False,,,
+2026-12-02,532618,Manor School Early Year Centre,Restaurant/Cafe/Canteen,Harmony Childrens Centre 38 Bridge Road,,London,Brent,NW10 9BX,Brent,5,2025-02-04,FHRS,False,51.5496066,-0.2563993,"Harmony Childrens Centre 38 Bridge Road, London, Brent, NW10 9BX"
+2026-12-02,533566,Manvaar,Restaurant/Cafe/Canteen,,,,,,Brent,5,2019-01-15,FHRS,False,,,
+2026-12-02,1288704,Marns Got Cake,Restaurant/Cafe/Canteen,,,,,,Brent,5,2020-10-30,FHRS,False,,,
+2026-12-02,1468280,Mbarawa Satellite,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-03-09,FHRS,False,,,
+2026-12-02,1296256,McLean Harriott,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-03-24,FHRS,False,,,
+2026-12-02,1587066,Melrose on the Hill Nursery,Restaurant/Cafe/Canteen,Melrose On The Hill St Andrews Church Hall Church Gardens,,Wembley,Brent,HA0 2QA,Brent,4,2026-06-15,FHRS,False,51.5587972,-0.3237081,"Melrose On The Hill St Andrews Church Hall Church Gardens, Wembley, Brent, HA0 2QA"
+2026-12-02,1178776,Merkur Slots,Restaurant/Cafe/Canteen,304 Neasden Lane,,London,Brent,NW10 0AD,Brent,5,2025-02-07,FHRS,False,51.5600734,-0.2509203,"304 Neasden Lane, London, Brent, NW10 0AD"
+2026-12-02,1537519,Merkur Slots,Restaurant/Cafe/Canteen,51 - 55 High Road,,London,Brent,NW10 2SU,Brent,5,2025-09-17,FHRS,False,51.5472961,-0.2270214,"51 - 55 High Road, London, Brent, NW10 2SU"
+2026-12-02,2021097,MMV,Restaurant/Cafe/Canteen,Unit 16 87 Ealing Road,,Wembley,Brent,HA0 4BD,Brent,5,2026-11-17,FHRS,False,,,"Unit 16 87 Ealing Road, Wembley, Brent, HA0 4BD"
+2026-12-02,1921704,Momo Patisserie,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,979853,Momzkitchen,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-02-27,FHRS,False,,,
+2026-12-02,1746135,Monalychee Trade Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-10-24,FHRS,False,,,
+2026-12-02,1178783,Montessori by Busy Bees (Busy Bees Nurseries Limited),Restaurant/Cafe/Canteen,120 Preston Hill,,Harrow,Brent,HA3 9SJ,Brent,5,2026-01-26,FHRS,False,51.5802012,-0.2902003,"120 Preston Hill, Harrow, Brent, HA3 9SJ"
+2026-12-02,869554,Mother Goose Childminding Services,Restaurant/Cafe/Canteen,24 Woodfield Avenue,,Wembley,Brent,HA0 3NR,Brent,Exempt,,FHRS,False,51.5612903,-0.3100549,"24 Woodfield Avenue, Wembley, Brent, HA0 3NR"
+2026-12-02,813609,Mrs Hollingsworth's,Restaurant/Cafe/Canteen,,,,,,Brent,5,2019-11-15,FHRS,False,,,
+2026-12-02,1354569,Mumbai Food Rickshaw,Restaurant/Cafe/Canteen,,,,,,Brent,5,2021-03-11,FHRS,False,,,
+2026-12-02,974236,My Choice,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-03-12,FHRS,False,,,
+2026-12-02,1603426,MY GRACIOUS FOODS,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-07-07,FHRS,False,,,
+2026-12-02,532928,My Packed Meal Box,Restaurant/Cafe/Canteen,,,,,,Brent,4,2018-11-08,FHRS,False,,,
+2026-12-02,1616149,N Family Club,Restaurant/Cafe/Canteen,1 - 2 Oberman Road,,London,Brent,NW10 1DR,Brent,5,2026-05-11,FHRS,False,51.553921,-0.2441891,"1 - 2 Oberman Road, London, Brent, NW10 1DR"
+2026-12-02,1537517,Nagli's Nosh,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-09-18,FHRS,False,,,
+2026-12-02,532649,Naira Grill,Restaurant/Cafe/Canteen,13 The Broadway,,Wembley,Brent,HA9 8JU,Brent,2,2026-10-01,FHRS,False,,,"13 The Broadway, Wembley, Brent, HA9 8JU"
+2026-12-02,2021043,New Dawn Nursery,Restaurant/Cafe/Canteen,Alperton Baptist Church Hall Ealing Road,,Wembley,Brent,HA0 4BY,Brent,5,2026-09-11,FHRS,False,,,"Alperton Baptist Church Hall Ealing Road, Wembley, Brent, HA0 4BY"
+2026-12-02,710591,NEW TESTAMENT CHURCH OF GOD,Restaurant/Cafe/Canteen,165 - 167 High Road,,London,Brent,NW10 2SG,Brent,5,2023-01-13,FHRS,False,51.5471448,-0.2330849,"165 - 167 High Road, London, Brent, NW10 2SG"
+2026-12-02,801351,Nfinity Cakes,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-09-05,FHRS,False,,,
+2026-12-02,532372,Nicoll Road Nursery,Restaurant/Cafe/Canteen,Nicoll Road Nursery 40 Nicoll Road,,London,Brent,NW10 9AB,Brent,5,2026-07-15,FHRS,False,,,"Nicoll Road Nursery 40 Nicoll Road, London, Brent, NW10 9AB"
+2026-12-02,532385,North Stars Nursery,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-11-03,FHRS,False,,,
+2026-12-02,1894954,Nuun,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-05-08,FHRS,False,,,
+2026-12-02,2021048,Olive Branch,Restaurant/Cafe/Canteen,162 Manor Park Road,,London,Brent,NW10 4JT,Brent,AwaitingInspection,,FHRS,False,,,"162 Manor Park Road, London, Brent, NW10 4JT"
+2026-12-02,1577961,Olive Branch,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-08-08,FHRS,False,,,
+2026-12-02,1534541,OM Made,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-05-19,FHRS,False,,,
+2026-12-02,1221216,Out of the Box,Restaurant/Cafe/Canteen,,,,,,Brent,3,2020-02-03,FHRS,False,,,
+2026-12-02,1292741,Outdoor Events Team Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,4,2021-12-16,FHRS,False,,,
+2026-12-02,1627582,Owls Daycare (Little Scientist Club),Restaurant/Cafe/Canteen,18A College Parade Salusbury Road,,London,Brent,NW6 6RN,Brent,5,2025-01-07,FHRS,False,,,"18A College Parade Salusbury Road, London, Brent, NW6 6RN"
+2026-12-02,532568,Owls Daycare Pre-school,Restaurant/Cafe/Canteen,Rainbow Montessori School London Inter Faith Centre 125 Salusbury Road,,London,Brent,NW6 6RG,Brent,5,2026-02-10,FHRS,False,,,"Rainbow Montessori School London Inter Faith Centre 125 Salusbury Road, London, Brent, NW6 6RG"
+2026-12-02,2021100,Pancakes Bar,Restaurant/Cafe/Canteen,Unit 20 87 Ealing Road,,Wembley,Brent,HA0 4BD,Brent,AwaitingInspection,,FHRS,False,51.5467528,-0.2972377,"Unit 20 87 Ealing Road, Wembley, Brent, HA0 4BD"
+2026-12-02,533820,Panthers,Restaurant/Cafe/Canteen,3 - 4 Glenmore Parade Ealing Road,,Wembley,Brent,HA0 4PJ,Brent,5,2023-10-18,FHRS,False,,,"3 - 4 Glenmore Parade Ealing Road, Wembley, Brent, HA0 4PJ"
+2026-12-02,1875834,Paricious Cakes,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-09-24,FHRS,False,,,
+2026-12-02,532987,Park Royal Centre for Mental Health,Restaurant/Cafe/Canteen,Park Royal Centre For Mental Health Central Way,,London,Brent,NW10 7FL,Brent,5,2025-06-06,FHRS,False,,,"Park Royal Centre For Mental Health Central Way, London, Brent, NW10 7FL"
+2026-12-02,1026351,Pavilion,Restaurant/Cafe/Canteen,Pavilion Stonebridge Recreation Ground Hillside,Stonebridge,London,Brent,NW10 8LW,Brent,4,2018-04-27,FHRS,False,51.5410661,-0.2662726,"Pavilion Stonebridge Recreation Ground Hillside, Stonebridge, London, Brent, NW10 8LW"
+2026-12-02,1193338,Petals Boutique UK,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-10-24,FHRS,False,,,
+2026-12-02,1570528,Phoenix Online Drinks (Unit 4106),Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,4,2023-09-12,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,833784,Pitanga NW,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-01-28,FHRS,False,,,
+2026-12-02,1683636,PNP Trading,Restaurant/Cafe/Canteen,9D Osram Road,East Lane Business Park,Wembley,Brent,HA9 7NG,Brent,4,2023-11-29,FHRS,False,51.5651753,-0.2982528,"9D Osram Road, East Lane Business Park, Wembley, Brent, HA9 7NG"
+2026-12-02,1560837,Poppin Grub,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-08-17,FHRS,False,,,
+2026-12-02,1616152,Pramukh Kids Montessori,Restaurant/Cafe/Canteen,29 Ranelagh Road,,Wembley,Brent,HA0 4TW,Brent,5,2026-04-13,FHRS,False,51.5509703,-0.2997198,"29 Ranelagh Road, Wembley, Brent, HA0 4TW"
+2026-12-02,1926904,Press Point Juices,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-04-02,FHRS,False,,,
+2026-12-02,1866085,Preston Park Wellbeing Centre,Restaurant/Cafe/Canteen,Childrens Centre Preston Park Primary School College Road,,Wembley,Brent,HA9 8RJ,Brent,5,2025-10-28,FHRS,False,,,"Childrens Centre Preston Park Primary School College Road, Wembley, Brent, HA9 8RJ"
+2026-12-02,532514,Queenbee Nursery (Queenbee Nursery Limited),Restaurant/Cafe/Canteen,Queenbee Nursery 37 Queensbury Station Parade,,Edgware,Brent,HA8 5NN,Brent,5,2025-11-03,FHRS,False,51.5948917,-0.2844506,"Queenbee Nursery 37 Queensbury Station Parade, Edgware, Brent, HA8 5NN"
+2026-12-02,1581227,Real Happy Eats,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-07-12,FHRS,False,,,
+2026-12-02,532999,Redemption Roasters,Restaurant/Cafe/Canteen,7 Quad Road,East Lane Business Park,Wembley,Brent,HA9 7NE,Brent,3,2019-03-21,FHRS,False,,,"7 Quad Road, East Lane Business Park, Wembley, Brent, HA9 7NE"
+2026-12-02,532510,Regency Club,Restaurant/Cafe/Canteen,20 Queensbury Station Parade,,Edgware,Brent,HA8 5NR,Brent,5,2025-11-19,FHRS,False,51.5940605,-0.2846679,"20 Queensbury Station Parade, Edgware, Brent, HA8 5NR"
+2026-12-02,1987297,RENEUW- Khatri Corporation Ltd- Unit 2623,Restaurant/Cafe/Canteen,72 Fourth Way,,Wembley,Brent,HA9 0LH,Brent,AwaitingInspection,,FHRS,False,,,"72 Fourth Way, Wembley, Brent, HA9 0LH"
+2026-12-02,1021651,Rosy Chatsworth Catering,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-03-20,FHRS,False,,,
+2026-12-02,1095479,Ruach City Church,Restaurant/Cafe/Canteen,197 - 199 Kilburn High Road,,London,Brent,NW6 7HY,Brent,5,2025-01-17,FHRS,False,51.541227,-0.198156,"197 - 199 Kilburn High Road, London, Brent, NW6 7HY"
+2026-12-02,1560819,S&T Vegan Hut,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-06-19,FHRS,False,,,
+2026-12-02,1581229,Sally Holder,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-03-01,FHRS,False,,,
+2026-12-02,533199,Salvation Army Church,Restaurant/Cafe/Canteen,55 Chichester Road,,London,Brent,NW6 5QW,Brent,Exempt,,FHRS,False,51.5346296,-0.194264,"55 Chichester Road, London, Brent, NW6 5QW"
+2026-12-02,1250901,Sandra Duarte,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-11-03,FHRS,False,,,
+2026-12-02,1000793,Saucy Soca,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-10-20,FHRS,False,,,
+2026-12-02,917020,Scoop X Spoon,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-06-20,FHRS,False,,,
+2026-12-02,532370,Sea Cadet Corps,Restaurant/Cafe/Canteen,Sea Cadet Corps Building Welsh Harp Birchen Grove,,London,Brent,NW9 8SA,Brent,Exempt,,FHRS,False,51.5683395,-0.2577167,"Sea Cadet Corps Building Welsh Harp Birchen Grove, London, Brent, NW9 8SA"
+2026-12-02,1622674,Sea Rush Wellness Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,3,2024-04-22,FHRS,False,,,
+2026-12-02,1926909,Seasonal cupcake,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,532966,Shambhu's,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-04-03,FHRS,False,,,
+2026-12-02,1978147,ShaniTech (Unit 2B32),Restaurant/Cafe/Canteen,Access Self Storage 372 Ealing Road,,Wembley,Brent,HA0 1BH,Brent,AwaitingInspection,,FHRS,False,,,"Access Self Storage 372 Ealing Road, Wembley, Brent, HA0 1BH"
+2026-12-02,1962083,Shinasis Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,710597,Shirdi Sai Baba Temple Association of London,Restaurant/Cafe/Canteen,Shirdi Sai Baba Temple Association Of London Union Road,,Wembley,Brent,HA0 4AU,Brent,3,2025-06-17,FHRS,False,,,"Shirdi Sai Baba Temple Association Of London Union Road, Wembley, Brent, HA0 4AU"
+2026-12-02,930154,Shree Jalaram Jyot Mandir,Restaurant/Cafe/Canteen,Shree Jalaram Jyot Mandir Formerly Pavilion Wasps R F C Repton Avenue,,Wembley,Brent,HA0 3DW,Brent,5,2025-04-03,FHRS,False,,,"Shree Jalaram Jyot Mandir Formerly Pavilion Wasps R F C Repton Avenue, Wembley, Brent, HA0 3DW"
+2026-12-02,1178779,Shree Swaminarayan Mandir- Kingsbury,Restaurant/Cafe/Canteen,Shree Swaminarayan Mandir 211 Kingsbury Road,,London,Brent,NW9 8AQ,Brent,5,2025-05-07,FHRS,False,,,"Shree Swaminarayan Mandir 211 Kingsbury Road, London, Brent, NW9 8AQ"
+2026-12-02,532792,Shree Swaminarayan Temple,Restaurant/Cafe/Canteen,Shree Swaminarayan Temple 220 - 222 Willesden Lane,Willesden,London,Brent,NW2 5RG,Brent,Exempt,,FHRS,False,,,"Shree Swaminarayan Temple 220 - 222 Willesden Lane, Willesden, London, Brent, NW2 5RG"
+2026-12-02,1346365,Snuggle Bunnies,Restaurant/Cafe/Canteen,,,,,,Brent,3,2023-06-05,FHRS,False,,,
+2026-12-02,1639470,Sonal's Cake Studio,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-07-19,FHRS,False,,,
+2026-12-02,844832,South Vale Pre-School,Restaurant/Cafe/Canteen,St Georges Vicarage 970 Harrow Road,,Wembley,Brent,HA0 2QE,Brent,5,2025-12-01,FHRS,False,51.5589579,-0.32552,"St Georges Vicarage 970 Harrow Road, Wembley, Brent, HA0 2QE"
+2026-12-02,1619679,Spellbound from England (Unit 004),Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,4,2023-09-12,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,1799339,St Andrews Nursery,Restaurant/Cafe/Canteen,St Andrews Church Hall Church Lane,,London,Brent,NW9 8SX,Brent,5,2025-01-30,FHRS,False,51.5680394,-0.2617397,"St Andrews Church Hall Church Lane, London, Brent, NW9 8SX"
+2026-12-02,1596913,St Laurence's Larder & Open Kitchen & Foodbank,Restaurant/Cafe/Canteen,Christchurch Hall Willesden Lane,Kilburn,London,Brent,NW6 7BG,Brent,5,2025-01-30,FHRS,False,51.543716,-0.2109507,"Christchurch Hall Willesden Lane, Kilburn, London, Brent, NW6 7BG"
+2026-12-02,532969,St Michael Tokyngton Church Hall,Restaurant/Cafe/Canteen,St Michaels Church Hall Babington Rise,,Wembley,Brent,HA9 6SN,Brent,5,2023-03-22,FHRS,False,,,"St Michaels Church Hall Babington Rise, Wembley, Brent, HA9 6SN"
+2026-12-02,869553,St Michaels Nursery,Restaurant/Cafe/Canteen,St Michael's Nursery St Matthew's Church Hall St Marys Road,,London,Brent,NW10 4AU,Brent,5,2025-06-05,FHRS,False,51.541578,-0.249265,"St Michael's Nursery St Matthew's Church Hall St Marys Road, London, Brent, NW10 4AU"
+2026-12-02,532078,St Michaels Nursery (All Angels),Restaurant/Cafe/Canteen,St Michaels Nursery St Michaels And All Angels Church Hillside,Stonebridge,London,Brent,NW10 8LB,Brent,5,2026-04-15,FHRS,False,51.5411428,-0.2593044,"St Michaels Nursery St Michaels And All Angels Church Hillside, Stonebridge, London, Brent, NW10 8LB"
+2026-12-02,533031,St Michaels Nursery-All Souls Church Hall,Restaurant/Cafe/Canteen,St Michael's Nursery All Souls Church Hall 1 Station Road,,London,Brent,NW10 4UJ,Brent,5,2025-11-21,FHRS,False,,,"St Michael's Nursery All Souls Church Hall 1 Station Road, London, Brent, NW10 4UJ"
+2026-12-02,1616150,St Nicholas Nursery Kitchen- Inspired Learning Gp.(UK) Ltd,Restaurant/Cafe/Canteen,St Nicholas Preparatory School 22 Salmon Street,,London,Brent,NW9 8PN,Brent,5,2026-06-18,FHRS,False,,,"St Nicholas Preparatory School 22 Salmon Street, London, Brent, NW9 8PN"
+2026-12-02,1095490,Steeps Fire Cider,Restaurant/Cafe/Canteen,,,,,,Brent,5,2019-02-12,FHRS,False,,,
+2026-12-02,1845619,Steuarts Tea/House of Aromatic Ltd,Restaurant/Cafe/Canteen,Units 4-5 1000 North Circular Road,Neasden,London,Brent,NW2 7JP,Brent,5,2026-06-22,FHRS,False,,,"Units 4-5 1000 North Circular Road, Neasden, London, Brent, NW2 7JP"
+2026-12-02,532524,Sufra's Community Wellbeing Service Restaurant & Foodbank,Restaurant/Cafe/Canteen,1 Robson Avenue,,London,Brent,NW10 3SG,Brent,5,2025-07-29,FHRS,False,,,"1 Robson Avenue, London, Brent, NW10 3SG"
+2026-12-02,1537520,Sugar in Lust Ltd,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-08-29,FHRS,False,,,
+2026-12-02,1224976,Sugarcane Meals,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-06-16,FHRS,False,,,
+2026-12-02,533729,Suman's Variety Foods,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-09-26,FHRS,False,,,
+2026-12-02,1217340,Sunahs Crisis Team CIC,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-01-10,FHRS,False,,,
+2026-12-02,1250904,SWEET ´N´SUNNY BAKERY/J&P Delicatessen,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-10-29,FHRS,False,,,
+2026-12-02,1128882,Sweet Chin Chin/Steve and May's Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,3,2019-05-13,FHRS,False,,,
+2026-12-02,1313872,Sweet Jubs,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-10-21,FHRS,False,,,
+2026-12-02,1544654,Sylvia's Happy Childcare,Restaurant/Cafe/Canteen,131 Salusbury Road,,London,Brent,NW6 6RG,Brent,5,2025-10-02,FHRS,False,51.5398016,-0.2084221,"131 Salusbury Road, London, Brent, NW6 6RG"
+2026-12-02,1104450,Tamu Samak UK Nepalese Community Centre,Restaurant/Cafe/Canteen,Unit 1 Barham Park 660 Harrow Road,,Wembley,Brent,HA0 2HB,Brent,Exempt,,FHRS,False,51.5520964,-0.311073,"Unit 1 Barham Park 660 Harrow Road, Wembley, Brent, HA0 2HB"
+2026-12-02,1656270,Tart Bee,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,1544652,teesxbakery,Restaurant/Cafe/Canteen,77 Grove Crescent,,London,Brent,NW9 0LT,Brent,5,2022-11-04,FHRS,False,51.5893577,-0.2603336,"77 Grove Crescent, London, Brent, NW9 0LT"
+2026-12-02,1894959,Tempo Golf Club,Restaurant/Cafe/Canteen,57 - 59 Lonsdale Road,,London,Brent,NW6 6RA,Brent,4,2025-11-26,FHRS,False,51.5363884,-0.2051532,"57 - 59 Lonsdale Road, London, Brent, NW6 6RA"
+2026-12-02,1471663,The Angel's Home (The Angels Homes London Ltd),Restaurant/Cafe/Canteen,341 Kingsbury Road,,London,Brent,NW9 9PE,Brent,Exempt,,FHRS,False,,,"341 Kingsbury Road, London, Brent, NW9 9PE"
+2026-12-02,1104446,The Corner School,Restaurant/Cafe/Canteen,The Corner School Douglas Avenue,,Wembley,Brent,HA0 4DT,Brent,5,2024-05-08,FHRS,False,,,"The Corner School Douglas Avenue, Wembley, Brent, HA0 4DT"
+2026-12-02,1859220,The Crumb Drop,Restaurant/Cafe/Canteen,,,,,,Brent,5,2026-01-19,FHRS,False,,,
+2026-12-02,1957974,The Devil's Village (Unit N37),Restaurant/Cafe/Canteen,Unit 1 1000 North Circular Road,Neasden,London,Brent,NW2 7JP,Brent,AwaitingInspection,,FHRS,False,,,"Unit 1 1000 North Circular Road, Neasden, London, Brent, NW2 7JP"
+2026-12-02,1408500,The Easy Health Store Limited,Restaurant/Cafe/Canteen,23 Atlas Business Centre Oxgate Lane,,London,Brent,NW2 7HJ,Brent,4,2025-09-24,FHRS,False,51.5688736,-0.2326605,"23 Atlas Business Centre Oxgate Lane, London, Brent, NW2 7HJ"
+2026-12-02,532784,The Haridham Hindu Swaminarayan Temple-Yogi Divine Society,Restaurant/Cafe/Canteen,Hall Haridham Hindu Swaminarayan Temple 63 Woodcock Hill,,Harrow,Brent,HA3 0JH,Brent,Exempt,,FHRS,False,51.5821756,-0.3060613,"Hall Haridham Hindu Swaminarayan Temple 63 Woodcock Hill, Harrow, Brent, HA3 0JH"
+2026-12-02,945783,The Little Learners Montessori Nursery,Restaurant/Cafe/Canteen,The Little Learners Montessori Wembley Park United Reform Church East Lane,,Wembley,Brent,HA9 7NN,Brent,5,2025-09-10,FHRS,False,,,"The Little Learners Montessori Wembley Park United Reform Church East Lane, Wembley, Brent, HA9 7NN"
+2026-12-02,532475,The London Postal Sports & Social Association,Restaurant/Cafe/Canteen,Sports Ground Rear Of 136,Greenford Road,Greenford,Brent,HA1 3QL,Brent,Exempt,,FHRS,False,,,"Sports Ground Rear Of 136, Greenford Road, Greenford, Brent, HA1 3QL"
+2026-12-02,1451144,The Pav Bhaji House,Restaurant/Cafe/Canteen,,,,,,Brent,5,2022-11-16,FHRS,False,,,
+2026-12-02,1593495,Tots First Academy,Restaurant/Cafe/Canteen,264A East Lane,,Wembley,Brent,HA0 3LQ,Brent,5,2025-05-20,FHRS,False,,,"264A East Lane, Wembley, Brent, HA0 3LQ"
+2026-12-02,533737,Treetops Nursery,Restaurant/Cafe/Canteen,Treetops Children Centre Doyle Gardens,,London,Brent,NW10 3SQ,Brent,5,2025-10-20,FHRS,False,,,"Treetops Children Centre Doyle Gardens, London, Brent, NW10 3SQ"
+2026-12-02,1651818,Trevell Events,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-12-06,FHRS,False,,,
+2026-12-02,1683641,Turkish Foods,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-09-09,FHRS,False,,,
+2026-12-02,1582320,Umma's Kitchen,Restaurant/Cafe/Canteen,,,,,,Brent,5,2023-09-21,FHRS,False,,,
+2026-12-02,1730352,Unique drinks (Unit 5706),Restaurant/Cafe/Canteen,Self Storage House 164 Honeypot Lane,,Stanmore,Brent,HA7 1EE,Brent,AwaitingInspection,,FHRS,False,51.5927505,-0.2874621,"Self Storage House 164 Honeypot Lane, Stanmore, Brent, HA7 1EE"
+2026-12-02,2021103,UNITED BiRYANI KINGDOM / BIRYANI ADDICT,Restaurant/Cafe/Canteen,Unit 21 87 Ealing Road,,Wembley,Brent,HA0 4BD,Brent,AwaitingInspection,,FHRS,False,51.5467528,-0.2972377,"Unit 21 87 Ealing Road, Wembley, Brent, HA0 4BD"
+2026-12-02,1845626,Urooj,Restaurant/Cafe/Canteen,,,,,,Brent,5,2025-12-09,FHRS,False,,,
+2026-12-02,2021037,Vico Sandwich Bar & Coffee,Restaurant/Cafe/Canteen,119A Kenton Road,,Harrow,Brent,HA3 0AZ,Brent,AwaitingInspection,,FHRS,False,51.5814971,-0.3176623,"119A Kenton Road, Harrow, Brent, HA3 0AZ"
+2026-12-02,532819,Villas Day Nursery,Restaurant/Cafe/Canteen,Villas Day Nursery 78A Brondesbury Villas,,London,Brent,NW6 6AD,Brent,5,2025-01-07,FHRS,False,,,"Villas Day Nursery 78A Brondesbury Villas, London, Brent, NW6 6AD"
+2026-12-02,532368,Welsh Harp Sailing Club,Restaurant/Cafe/Canteen,Welsh Harp Sailing Club Birchen Grove,,London,Brent,NW9 8SA,Brent,Exempt,,FHRS,False,51.5678949,-0.2574451,"Welsh Harp Sailing Club Birchen Grove, London, Brent, NW9 8SA"
+2026-12-02,1067279,Wembley Central Masjid,Restaurant/Cafe/Canteen,35 - 37 Ealing Road,,Wembley,Brent,HA0 4AE,Brent,Exempt,,FHRS,False,,,"35 - 37 Ealing Road, Wembley, Brent, HA0 4AE"
+2026-12-02,1021679,Wembley Park Montesorri,Restaurant/Cafe/Canteen,5 Lakeside Way,,Wembley,Brent,HA9 0BU,Brent,5,2025-09-01,FHRS,False,,,"5 Lakeside Way, Wembley, Brent, HA9 0BU"
+2026-12-02,1987299,Wembley Primary School- Breakfast Club,Restaurant/Cafe/Canteen,School Kitchen Wembley Primary School East Lane,,Wembley,Brent,HA9 7NW,Brent,5,2026-09-04,FHRS,False,,,"School Kitchen Wembley Primary School East Lane, Wembley, Brent, HA9 7NW"
+2026-12-02,532630,Wembley Sudbury Tennis Club,Restaurant/Cafe/Canteen,Wembley Sudbury Tennis Club Sylvester Road,,Wembley,Brent,HA0 3AB,Brent,Exempt,,FHRS,False,,,"Wembley Sudbury Tennis Club Sylvester Road, Wembley, Brent, HA0 3AB"
+2026-12-02,1838465,Wembley United Synagogue,Restaurant/Cafe/Canteen,88 Wembley Park Drive,,Wembley,Brent,HA9 8HW,Brent,5,2025-07-08,FHRS,False,51.5615972,-0.2847235,"88 Wembley Park Drive, Wembley, Brent, HA9 8HW"
+2026-12-02,1408503,Wetherby House Montessori Kensal Rise,Restaurant/Cafe/Canteen,Spring Hall 29 - 31 Purves Road,,London,Brent,NW10 5SX,Brent,5,2025-06-03,FHRS,False,51.5324047,-0.228826,"Spring Hall 29 - 31 Purves Road, London, Brent, NW10 5SX"
+2026-12-02,1838458,Wetherby House Montessori Kensal Village,Restaurant/Cafe/Canteen,Kensal Rise Methodist Church Chamberlayne Road,,London,Brent,NW10 3NT,Brent,5,2025-06-03,FHRS,False,,,"Kensal Rise Methodist Church Chamberlayne Road, London, Brent, NW10 3NT"
+2026-12-02,813668,Who loves Cupcakes,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-03-25,FHRS,False,,,
+2026-12-02,1502187,Wholerich Foods,Restaurant/Cafe/Canteen,Unit 31 284 Water Road,,Wembley,Brent,HA0 1HX,Brent,4,2025-01-21,FHRS,False,,,"Unit 31 284 Water Road, Wembley, Brent, HA0 1HX"
+2026-12-02,532539,Willesden District Social Club,Restaurant/Cafe/Canteen,Willesden District Social Club St Thomas's Road,,London,Brent,NW10 4AH,Brent,5,2024-10-31,FHRS,False,,,"Willesden District Social Club St Thomas's Road, London, Brent, NW10 4AH"
+2026-12-02,532657,WILLESDEN WORKING MENS CLUB,Restaurant/Cafe/Canteen,Willesden Working Mens Club 202 Villiers Road,,London,Brent,NW2 5PU,Brent,Exempt,,FHRS,False,,,"Willesden Working Mens Club 202 Villiers Road, London, Brent, NW2 5PU"
+2026-12-02,531978,Willow Family Wellbeing Centre Nursery,Restaurant/Cafe/Canteen,The Willow Childrens Centre Barnhill Road,,Wembley,Brent,HA9 9YP,Brent,5,2025-09-02,FHRS,False,,,"The Willow Childrens Centre Barnhill Road, Wembley, Brent, HA9 9YP"
+2026-12-02,532781,Windermere Nursery,Restaurant/Cafe/Canteen,Windermere Nursery Windermere Avenue,,Wembley,Brent,HA9 8QT,Brent,Exempt,,FHRS,False,51.5705013,-0.3077511,"Windermere Nursery Windermere Avenue, Wembley, Brent, HA9 8QT"
+2026-12-02,533248,Wise Day Centre,Restaurant/Cafe/Canteen,W I S E Day Care Centre Alric Avenue,,London,Brent,NW10 8RA,Brent,Exempt,,FHRS,False,,,"W I S E Day Care Centre Alric Avenue, London, Brent, NW10 8RA"
+2026-12-02,1683634,World Nutrition,Restaurant/Cafe/Canteen,Suite 15 Continental House 497 Sunleigh Road,,Wembley,Brent,HA0 4LY,Brent,3,2023-12-12,FHRS,False,,,"Suite 15 Continental House 497 Sunleigh Road, Wembley, Brent, HA0 4LY"
+2026-12-02,1084527,Wow Savannah Taste,Restaurant/Cafe/Canteen,,,,,,Brent,5,2024-07-19,FHRS,False,,,
+2026-12-02,1931019,Yali Bakes,Restaurant/Cafe/Canteen,,,,,,Brent,AwaitingInspection,,FHRS,False,,,
+2026-12-02,1284839,Yanni's Biryani,Restaurant/Cafe/Canteen,,,,,,Brent,3,2020-09-17,FHRS,False,,,
+2026-12-02,1730358,Zorba Online- HV Sales Limited,Restaurant/Cafe/Canteen,Ground Floor 455C Sunleigh Road,,Wembley,Brent,HA0 4LY,Brent,4,2026-02-05,FHRS,False,51.5389514,-0.2950344,"Ground Floor 455C Sunleigh Road, Wembley, Brent, HA0 4LY"
+2026-12-02,2021112,Jenny Koo's Kitchen,Restaurant/Cafe/Canteen,Unit 15,The Market,Dartmouth,,TQ6 9SE,South Hams,5,2026-10-14,FHRS,False,50.351515,-3.5803024,"Unit 15, The Market, Dartmouth, TQ6 9SE"
+2026-12-02,2021111,Marldon Christmas Tree Farm Cafe,Restaurant/Cafe/Canteen,Marldon Christmas Tree Farm,Westerland,Marldon,,TQ3 1RR,South Hams,AwaitingInspection,,FHRS,False,50.4530856,-3.6004801,"Marldon Christmas Tree Farm, Westerland, Marldon, TQ3 1RR"
+2026-12-02,2021109,Moor To Life CIC,Restaurant/Cafe/Canteen,Wrangaton Golf Club,Wrangaton,,,TQ10 9HJ,South Hams,AwaitingInspection,,FHRS,False,50.4063276,-3.8626806,"Wrangaton Golf Club, Wrangaton, TQ10 9HJ"
+2026-12-02,2021114,Start Bay Studio Ltd,Restaurant/Cafe/Canteen,Start Bay Studio,Torcross,,,TQ7 2TG,South Hams,AwaitingInspection,,FHRS,False,,,"Start Bay Studio, Torcross, TQ7 2TG"
+2026-12-02,2020330,Richmond Motor Group,Restaurant/Cafe/Canteen,Unit B,7 Fitzherbert Road,Portsmouth,,PO6 1RU,Portsmouth,5,2026-11-25,FHRS,False,50.8431945,-1.0343159,"Unit B, 7 Fitzherbert Road, Portsmouth, PO6 1RU"
+2026-12-02,1389402,The Rutland Vineyard,Restaurant/Cafe/Canteen,,Barrowden Road,Ketton,Stamford,PE9 3RJ,Rutland,5,2026-11-19,FHRS,False,52.6230354309082,-0.548901975154877,"Barrowden Road, Ketton, Stamford, PE9 3RJ"
+2026-12-02,2021003,Coffee Couture,Restaurant/Cafe/Canteen,22 Cross Hills,Kippax,Leeds,,LS25 7JP,Leeds,AwaitingInspection,,FHRS,False,53.7667908,-1.3707046,"22 Cross Hills, Kippax, Leeds, LS25 7JP"
+2026-12-02,2021007,Dragon 8/New Altitude Chinese Takeaway,Restaurant/Cafe/Canteen,76 Cross Gates Road,Cross Gates,Leeds,,LS15 7NN,Leeds,AwaitingInspection,,FHRS,False,53.808053,-1.460545,"76 Cross Gates Road, Cross Gates, Leeds, LS15 7NN"
+2026-12-02,2020997,Fern Modern Sushi 2,Restaurant/Cafe/Canteen,Ground Floor Front Left,31 - 32 Park Row,Leeds,,LS1 5JD,Leeds,AwaitingInspection,,FHRS,False,53.798148,-1.547498,"Ground Floor Front Left, 31 - 32 Park Row, Leeds, LS1 5JD"
+2026-12-02,2021014,ILLYRIAN,Restaurant/Cafe/Canteen,321 Harehills Lane,Leeds,,,LS9 6AA,Leeds,AwaitingInspection,,FHRS,False,53.8101881,-1.5102411,"321 Harehills Lane, Leeds, LS9 6AA"
+2026-12-02,2021010,Maughans Aire,Restaurant/Cafe/Canteen,Unit C,3 South Brook Street,Hunslet,Leeds,LS10 1FT,Leeds,AwaitingInspection,,FHRS,False,,,"Unit C, 3 South Brook Street, Hunslet, Leeds, LS10 1FT"
+2026-12-02,2021017,Prison Island Leeds,Restaurant/Cafe/Canteen,72 Merrion Street,Leeds,,,LS2 8LW,Leeds,AwaitingInspection,,FHRS,False,53.8009276,-1.5436624,"72 Merrion Street, Leeds, LS2 8LW"
+2026-12-02,2021012,Suma Matcha,Restaurant/Cafe/Canteen,32 Lands Lane,Leeds,,,LS1 6LB,Leeds,AwaitingInspection,,FHRS,False,53.7986157,-1.5432005,"32 Lands Lane, Leeds, LS1 6LB"
+2026-12-02,2020289,M & R Cafe Ltd,Restaurant/Cafe/Canteen,Unit 13-14,Block G  Penmaen Industrial Estate,Pontllanfraith,Blackwood,NP12 2DQ,Caerphilly,AwaitingInspection,,FHRS,False,51.6600664,-3.1877115,"Unit 13-14, Block G  Penmaen Industrial Estate, Pontllanfraith, Blackwood, NP12 2DQ"
+2026-12-02,2020288,The Darran,Restaurant/Cafe/Canteen,The Darran,2 St Marys Street,,Risca,NP11 6GU,Caerphilly,AwaitingInspection,,FHRS,False,51.6158988,-3.1068596,"The Darran, 2 St Marys Street, Risca, NP11 6GU"
+2026-12-02,2020291,Village Coffee Shop,Restaurant/Cafe/Canteen,24 Church Street,,Bedwas,Caerphilly,CF83 8EB,Caerphilly,AwaitingInspection,,FHRS,False,51.5914714,-3.1988719,"24 Church Street, Bedwas, Caerphilly, CF83 8EB"
+2026-12-02,2020274,Sainsburys Taste Cafe,Restaurant/Cafe/Canteen,Sainsbury's,Foxes Road,Newport,Isle Of Wight,PO30 5ZB,Isle of Wight,AwaitingInspection,,FHRS,True,50.701617,-1.299835,"Sainsbury's, Foxes Road, Newport, Isle Of Wight, PO30 5ZB"
+2026-12-02,2020273,The Couch Potato,Restaurant/Cafe/Canteen,7 Union Street,Ryde,Isle Of Wight,,PO33 2DU,Isle of Wight,AwaitingInspection,,FHRS,False,50.7318992614746,-1.16130197048187,"7 Union Street, Ryde, Isle Of Wight, PO33 2DU"
+2026-12-02,375822,Rajah,Restaurant/Cafe/Canteen,324 West Barnes Lane,,New Malden,Merton,KT3 6NB,Merton,5,2026-05-28,FHRS,False,51.3944205,-0.2383148,"324 West Barnes Lane, New Malden, Merton, KT3 6NB"
+2026-12-02,2021120,Thinnai,Restaurant/Cafe/Canteen,98 Burlington Road,New Malden,,,KT3 4NT,Kingston-Upon-Thames,AwaitingInspection,,FHRS,False,51.3988398,-0.2493729,"98 Burlington Road, New Malden, KT3 4NT"
+2026-12-02,2020225,Starbucks,Restaurant/Cafe/Canteen,Unit 3 Bridgend Designer Outlet,,Bridgend,,CF32 9SU,Pen-y-bont ar Ogwr,AwaitingInspection,,FHRS,False,51.5322485,-3.5753662,"Unit 3 Bridgend Designer Outlet, Bridgend, CF32 9SU"
+2026-12-02,2020873,Babi & Brew Play Cafe,Restaurant/Cafe/Canteen,,43 Church Road,Ton Pentre,Pentre,CF41 7EG,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,51.647023,-3.4888034,"43 Church Road, Ton Pentre, Pentre, CF41 7EG"
+2026-12-02,2020882,Starbucks,Restaurant/Cafe/Canteen,Sainsburys,Heol Y Pant,Talbot Green,Pontyclun,CF72 8FN,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,51.5323456,-3.3856665,"Sainsburys, Heol Y Pant, Talbot Green, Pontyclun, CF72 8FN"
+2026-12-02,2020880,Taste Cafe,Restaurant/Cafe/Canteen,Sainsbury's Brown Lennox Retail Park,Ynysangharad Road,Pontypridd,,CF37 4DA,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,51.6018482,-3.3322907,"Sainsbury's Brown Lennox Retail Park, Ynysangharad Road, Pontypridd, CF37 4DA"
+2026-12-02,2020881,The Badgers Try Line Cafe & Grill,Restaurant/Cafe/Canteen,Pontyclun Rugby Club,Llantrisant Road,Pontyclun,,CF72 9DQ,Rhondda Cynon Taf,AwaitingInspection,,FHRS,False,,,"Pontyclun Rugby Club, Llantrisant Road, Pontyclun, CF72 9DQ"
+2026-12-02,2020397,KFC,Restaurant/Cafe/Canteen,KFC,2 Station Road,Queensferry,Flintshire,CH5 1SX,Sir y Fflint,AwaitingInspection,,FHRS,False,53.2059316,-3.0237106,"KFC, 2 Station Road, Queensferry, Flintshire, CH5 1SX"
+2026-12-02,765448,Ride on Motorcycle Ltd,Restaurant/Cafe/Canteen,,60 Queen Elizabeth Avenue,Hillington Park,Glasgow,G52 4NQ,Renfrewshire,Pass,2019-06-27,FHIS,False,55.856625,-4.372706,"60 Queen Elizabeth Avenue, Hillington Park, Glasgow, G52 4NQ"
+2026-12-02,2020262,Chickings,Restaurant/Cafe/Canteen,132 Crwys Road,Cathays,Cardiff,,CF24 4NR,Cardiff,AwaitingInspection,,FHRS,False,51.49669,-3.1808951,"132 Crwys Road, Cathays, Cardiff, CF24 4NR"
+2026-12-02,2020263,Coffi Lab,Restaurant/Cafe/Canteen,287 Cyncoed Road,Cyncoed,Cardiff,,CF23 6PA,Cardiff,AwaitingInspection,,FHRS,False,51.5253515,-3.1659619,"287 Cyncoed Road, Cyncoed, Cardiff, CF23 6PA"
+2026-12-02,2020251,Korai Indian Takeaway,Restaurant/Cafe/Canteen,The Vulcan Lounge 2 Wyeverne Road,Cathays,Cardiff,,CF24 4BH,Cardiff,AwaitingInspection,,FHRS,False,51.4897487,-3.1745654,"The Vulcan Lounge 2 Wyeverne Road, Cathays, Cardiff, CF24 4BH"
+2026-12-02,2020259,Lane7 Cardiff,Restaurant/Cafe/Canteen,Par 59 71 - 74 St Mary Street,Cathays,Cardiff,,CF10 1FA,Cardiff,AwaitingInspection,,FHRS,False,51.4770034,-3.1773332,"Par 59 71 - 74 St Mary Street, Cathays, Cardiff, CF10 1FA"
+2026-12-02,2020261,Noodle bar,Restaurant/Cafe/Canteen,11 Pen-y-wain Road,Roath,Cardiff,,CF24 4GB,Cardiff,AwaitingInspection,,FHRS,False,51.4978784,-3.1708846,"11 Pen-y-wain Road, Roath, Cardiff, CF24 4GB"
+2026-12-02,2020252,Yemenat,Restaurant/Cafe/Canteen,24 City Road,Roath,Cardiff,,CF24 3DL,Cardiff,AwaitingInspection,,FHRS,False,51.486309,-3.165795,"24 City Road, Roath, Cardiff, CF24 3DL"
+2026-12-02,2020624,777 Tea & Fry,Restaurant/Cafe/Canteen,,25-27 HARKNESS STREET,MANCHESTER,,M12 6BT,Manchester,AwaitingInspection,,FHRS,False,53.4710786,-2.2190227,"25-27 HARKNESS STREET, MANCHESTER, M12 6BT"
+2026-12-02,2020627,AGADIR BAY RESTAURANT AND CAFÈ,Restaurant/Cafe/Canteen,,312 PLATT LANE,MANCHESTER,,M14 7BZ,Manchester,AwaitingInspection,,FHRS,False,53.4470353,-2.237911,"312 PLATT LANE, MANCHESTER, M14 7BZ"
+2026-12-02,2020501,AL BASHA LEBANESE FOOD & GRILL,Restaurant/Cafe/Canteen,,1010 STOCKPORT ROAD,MANCHESTER,,M19 3WN,Manchester,AwaitingInspection,,FHRS,False,53.4417552,-2.1898569,"1010 STOCKPORT ROAD, MANCHESTER, M19 3WN"
+2026-12-02,2020415,BBQ chinese restaurant & Mr hong noodles,Restaurant/Cafe/Canteen,,45-47 Faulkner Street,Manchester,,M1 4EE,Manchester,AwaitingInspection,,FHRS,False,53.478277,-2.239579,"45-47 Faulkner Street, Manchester, M1 4EE"
+2026-12-02,2020473,BEANSTER,Restaurant/Cafe/Canteen,,7 Cooper Street,Manchester,,M2 2FW,Manchester,AwaitingInspection,,FHRS,False,53.4792946,-2.2423543,"7 Cooper Street, Manchester, M2 2FW"
+2026-12-02,2020628,Berry Boys,Restaurant/Cafe/Canteen,,7-9 ST ANN STREET,MANCHESTER,,M2 7LG,Manchester,AwaitingInspection,,FHRS,False,53.4820366,-2.2465289,"7-9 ST ANN STREET, MANCHESTER, M2 7LG"
+2026-12-02,2020466,Burger & Co,Restaurant/Cafe/Canteen,,220 WILMSLOW ROAD,MANCHESTER,,M14 6LF,Manchester,AwaitingInspection,,FHRS,False,53.4442586,-2.2186242,"220 WILMSLOW ROAD, MANCHESTER, M14 6LF"
+2026-12-02,2020505,Burger box,Restaurant/Cafe/Canteen,,556 STOCKPORT ROAD,MANCHESTER,,M12 4JJ,Manchester,2,2026-09-23,FHRS,False,53.456766,-2.2007522,"556 STOCKPORT ROAD, MANCHESTER, M12 4JJ"
+2026-12-02,2020549,Cafe on the Park,Restaurant/Cafe/Canteen,PRINCESS PARKWAY PARKWAY BUSINESS PARK,PRINCESS ROAD,MANCHESTER,,M14 7HR,Manchester,AwaitingInspection,,FHRS,False,53.4469296,-2.2457399,"PRINCESS PARKWAY PARKWAY BUSINESS PARK, PRINCESS ROAD, MANCHESTER, M14 7HR"
+2026-12-02,2020630,Charminar,Restaurant/Cafe/Canteen,,65-67 WILMSLOW ROAD,MANCHESTER,,M14 5TB,Manchester,AwaitingInspection,,FHRS,False,53.456219,-2.2253117,"65-67 WILMSLOW ROAD, MANCHESTER, M14 5TB"
+2026-12-02,2020417,Chicago bro's,Restaurant/Cafe/Canteen,,119 MANCHESTER ROAD,MANCHESTER,,M21 9PG,Manchester,AwaitingInspection,,FHRS,False,53.4474444,-2.2775431,"119 MANCHESTER ROAD, MANCHESTER, M21 9PG"
+2026-12-02,2020633,Chik,Restaurant/Cafe/Canteen,,7 WILMSLOW ROAD,MANCHESTER,,M14 5FT,Manchester,AwaitingInspection,,FHRS,False,53.4580773,-2.2265414,"7 WILMSLOW ROAD, MANCHESTER, M14 5FT"
+2026-12-02,2020503,Chikfi fried chicken,Restaurant/Cafe/Canteen,,92 CLAREMONT ROAD,MANCHESTER,,M14 4RR,Manchester,AwaitingInspection,,FHRS,True,53.4532146,-2.2447821,"92 CLAREMONT ROAD, MANCHESTER, M14 4RR"
+2026-12-02,2020413,Cluckinn,Restaurant/Cafe/Canteen,,197 FOG LANE,MANCHESTER,,M20 6FJ,Manchester,AwaitingInspection,,FHRS,False,53.4213599,-2.2162494,"197 FOG LANE, MANCHESTER, M20 6FJ"
+2026-12-02,2020461,Creamy Croissant,Restaurant/Cafe/Canteen,,318 PALATINE ROAD,MANCHESTER,,M22 4FW,Manchester,AwaitingInspection,,FHRS,False,53.4095224,-2.2568227,"318 PALATINE ROAD, MANCHESTER, M22 4FW"
+2026-12-02,2020431,DAILY BAGEL,Restaurant/Cafe/Canteen,,68 Bridge Street,Manchester,,M3 2RJ,Manchester,AwaitingInspection,,FHRS,False,53.4808275,-2.2487823,"68 Bridge Street, Manchester, M3 2RJ"
+2026-12-02,2020609,Diecast,Restaurant/Cafe/Canteen,,51-53 DUCIE STREET,MANCHESTER,,M1 2JQ,Manchester,AwaitingInspection,,FHRS,False,53.4806449,-2.2275501,"51-53 DUCIE STREET, MANCHESTER, M1 2JQ"
+2026-12-02,2020529,Fez Cafe,Restaurant/Cafe/Canteen,,14 LOCKETT STREET,MANCHESTER,,M8 8EE,Manchester,AwaitingInspection,,FHRS,False,53.4937089,-2.2507713,"14 LOCKETT STREET, MANCHESTER, M8 8EE"
+2026-12-02,2020622,Floss n Grind also T/as Go Barista,Restaurant/Cafe/Canteen,,60 BIRCH HALL LANE,MANCHESTER,,M13 0XL,Manchester,AwaitingInspection,,FHRS,False,53.4532226,-2.2071504,"60 BIRCH HALL LANE, MANCHESTER, M13 0XL"
+2026-12-02,2020429,Food heist,Restaurant/Cafe/Canteen,,316 Wilmslow Road,Manchester,,M14 6XQ,Manchester,AwaitingInspection,,FHRS,False,53.440635,-2.219962,"316 Wilmslow Road, Manchester, M14 6XQ"
+2026-12-02,2020636,Jin Ji,Restaurant/Cafe/Canteen,,PORTLAND STREET,MANCHESTER,,M1 4QU,Manchester,AwaitingInspection,,FHRS,False,,,"PORTLAND STREET, MANCHESTER, M1 4QU"
+2026-12-02,2020451,Kabinet Cafe,Restaurant/Cafe/Canteen,,20-26 Kay Street,Manchester,,M11 2DU,Manchester,AwaitingInspection,,FHRS,False,53.4743717,-2.2022362,"20-26 Kay Street, Manchester, M11 2DU"
+2026-12-02,2020581,LAHORI PARATHA,Restaurant/Cafe/Canteen,,1020 STOCKPORT ROAD,MANCHESTER,,M19 3WN,Manchester,AwaitingInspection,,FHRS,False,53.4415038,-2.1897203,"1020 STOCKPORT ROAD, MANCHESTER, M19 3WN"
+2026-12-02,2020601,Leni,Restaurant/Cafe/Canteen,CARDING BUILDING,41 WHITWORTH STREET,MANCHESTER,,M1 3AR,Manchester,AwaitingInspection,,FHRS,False,,,"CARDING BUILDING, 41 WHITWORTH STREET, MANCHESTER, M1 3AR"
+2026-12-02,2020571,Lost Restaurant,Restaurant/Cafe/Canteen,,1 SPINNINGFIELDS SQUARE,MANCHESTER,,M3 3AP,Manchester,AwaitingInspection,,FHRS,False,53.4797477,-2.2493938,"1 SPINNINGFIELDS SQUARE, MANCHESTER, M3 3AP"
+2026-12-02,2020615,Maison Pralin,Restaurant/Cafe/Canteen,UNIT 1 MM2 BUILDING,REDHILL STREET,MANCHESTER,,M4 5BA,Manchester,AwaitingInspection,,FHRS,False,53.4829777,-2.228144,"UNIT 1 MM2 BUILDING, REDHILL STREET, MANCHESTER, M4 5BA"
+2026-12-02,2020605,Manchester City Football Club - Heart of the City,Restaurant/Cafe/Canteen,CITY FOOTBALL ACADEMY,400 ASHTON NEW ROAD,MANCHESTER,,M11 4TQ,Manchester,AwaitingInspection,,FHRS,False,53.4814655,-2.1936489,"CITY FOOTBALL ACADEMY, 400 ASHTON NEW ROAD, MANCHESTER, M11 4TQ"
+2026-12-02,2020604,Manchester City Football Club - Public,Restaurant/Cafe/Canteen,ETIHAD STADIUM,ASHTON NEW ROAD,MANCHESTER,,M11 3FF,Manchester,AwaitingInspection,,FHRS,False,,,"ETIHAD STADIUM, ASHTON NEW ROAD, MANCHESTER, M11 3FF"
+2026-12-02,2020539,Milverton Lounge,Restaurant/Cafe/Canteen,,17 ANSON ROAD,MANCHESTER,,M14 5BZ,Manchester,AwaitingInspection,,FHRS,False,53.4566591,-2.215721,"17 ANSON ROAD, MANCHESTER, M14 5BZ"
+2026-12-02,1821155,Mumma's Fried Chicken,Restaurant/Cafe/Canteen,Mackie Mayor,1 Eagle Street,Manchester,,M4 5BU,Manchester,3,2026-10-07,FHRS,False,53.4854698181152,-2.23493194580078,"Mackie Mayor, 1 Eagle Street, Manchester, M4 5BU"
+2026-12-02,2020574,Mumsome Foods UK,Restaurant/Cafe/Canteen,UNIT 50 BROMLEY YARD,2 PEARY STREET,MANCHESTER,,M4 4LT,Manchester,AwaitingInspection,,FHRS,False,,,"UNIT 50 BROMLEY YARD, 2 PEARY STREET, MANCHESTER, M4 4LT"
+2026-12-02,2020528,My Abaseen,Restaurant/Cafe/Canteen,,484 CHEETHAM HILL ROAD,MANCHESTER,,M8 9JW,Manchester,AwaitingInspection,,FHRS,False,53.5107508,-2.2439662,"484 CHEETHAM HILL ROAD, MANCHESTER, M8 9JW"
+2026-12-02,2020578,My Kabul,Restaurant/Cafe/Canteen,,42-44 WILMSLOW ROAD,MANCHESTER,,M14 5TQ,Manchester,AwaitingInspection,,FHRS,False,53.4555354,-2.2255641,"42-44 WILMSLOW ROAD, MANCHESTER, M14 5TQ"
+2026-12-02,2020508,New dilshad,Restaurant/Cafe/Canteen,,385 HOLLINWOOD AVENUE,MANCHESTER,,M40 0JQ,Manchester,AwaitingInspection,,FHRS,False,53.5245093,-2.1736347,"385 HOLLINWOOD AVENUE, MANCHESTER, M40 0JQ"
+2026-12-02,2020401,Ohio Fried Chicken,Restaurant/Cafe/Canteen,,24 WILMSLOW ROAD,MANCHESTER,,M14 5TQ,Manchester,AwaitingInspection,,FHRS,False,53.4559575,-2.2257621,"24 WILMSLOW ROAD, MANCHESTER, M14 5TQ"
+2026-12-02,2020577,Okami Den,Restaurant/Cafe/Canteen,THE SALMON OF KNOWLEDGE,655-657 WILMSLOW ROAD,MANCHESTER,,M20 6RA,Manchester,AwaitingInspection,,FHRS,False,53.418185,-2.2313551,"THE SALMON OF KNOWLEDGE, 655-657 WILMSLOW ROAD, MANCHESTER, M20 6RA"
+2026-12-02,2020642,Rajas Pizza Bar,Restaurant/Cafe/Canteen,,363 CHEETHAM HILL ROAD,MANCHESTER,,M8 9LS,Manchester,3,2026-09-08,FHRS,False,,,"363 CHEETHAM HILL ROAD, MANCHESTER, M8 9LS"
+2026-12-02,2020411,Range Desserts Northenden,Restaurant/Cafe/Canteen,,337 PALATINE ROAD,MANCHESTER,,M22 4HH,Manchester,AwaitingInspection,,FHRS,False,53.408786,-2.2565324,"337 PALATINE ROAD, MANCHESTER, M22 4HH"
+2026-12-02,2020482,Safire Restaurant & Grill,Restaurant/Cafe/Canteen,,275A UPPER BROOK STREET,MANCHESTER,,M13 0HR,Manchester,AwaitingInspection,,FHRS,False,53.4605052,-2.2212227,"275A UPPER BROOK STREET, MANCHESTER, M13 0HR"
+2026-12-02,2020426,Shalimar Grill,Restaurant/Cafe/Canteen,,94 Claremont Road,Manchester,,M14 4RR,Manchester,AwaitingInspection,,FHRS,False,53.453234,-2.244437,"94 Claremont Road, Manchester, M14 4RR"
+2026-12-02,2020446,Siam Smiles Thai Restaurant,Restaurant/Cafe/Canteen,,253 DEANSGATE,MANCHESTER,,M3 43N,Manchester,AwaitingInspection,,FHRS,False,,,"253 DEANSGATE, MANCHESTER, M3 43N"
+2026-12-02,2020534,Sotto Casa,Restaurant/Cafe/Canteen,,751 WILMSLOW ROAD,MANCHESTER,,M20 6NR,Manchester,AwaitingInspection,,FHRS,False,,,"751 WILMSLOW ROAD, MANCHESTER, M20 6NR"
+2026-12-02,2020440,Sovereign Clouds limited,Restaurant/Cafe/Canteen,,45-47 FAULKNER STREET,MANCHESTER,,M1 4EE,Manchester,AwaitingInspection,,FHRS,False,53.4785638,-2.2392613,"45-47 FAULKNER STREET, MANCHESTER, M1 4EE"
+2026-12-02,2020616,Sugar State also T/as Cake Stop,Restaurant/Cafe/Canteen,Universal Building,37-49 Devonshire Street North,Manchester,,M12 6JR,Manchester,AwaitingInspection,,FHRS,False,53.4712194,-2.2161712,"Universal Building, 37-49 Devonshire Street North, Manchester, M12 6JR"
+2026-12-02,2020424,The Coffee House,Restaurant/Cafe/Canteen,,753-755 Wilmslow Road,Manchester,,M20 6RN,Manchester,AwaitingInspection,,FHRS,False,53.4156855,-2.2316575,"753-755 Wilmslow Road, Manchester, M20 6RN"
+2026-12-02,2020612,The Village Chippy,Restaurant/Cafe/Canteen,,37 BLOOM STREET,MANCHESTER,,M1 3LY,Manchester,2,2026-11-06,FHRS,False,53.4771107,-2.2377767,"37 BLOOM STREET, MANCHESTER, M1 3LY"
+2026-12-02,2020520,The Wok Station (Longsight),Restaurant/Cafe/Canteen,,550 STOCKPORT ROAD,MANCHESTER,,M12 4JJ,Manchester,AwaitingInspection,,FHRS,False,53.4568738,-2.2007978,"550 STOCKPORT ROAD, MANCHESTER, M12 4JJ"
+2026-12-02,2020548,Top Tier Kitchen,Restaurant/Cafe/Canteen,UNIT 2,137-139 CHEETHAM HILL ROAD,MANCHESTER,,M8 8LY,Manchester,AwaitingInspection,,FHRS,False,53.4946167,-2.2394268,"UNIT 2, 137-139 CHEETHAM HILL ROAD, MANCHESTER, M8 8LY"
+2026-12-02,2020497,VENICE,Restaurant/Cafe/Canteen,,615 WILBRAHAM ROAD,MANCHESTER,,M21 9AN,Manchester,AwaitingInspection,,FHRS,False,53.4423612,-2.2795426,"615 WILBRAHAM ROAD, MANCHESTER, M21 9AN"
+2026-12-02,2020439,Vicky's place,Restaurant/Cafe/Canteen,CAFE INSIDE SELCO,2 TIMPSON ROAD,MANCHESTER,,M23 9LL,Manchester,AwaitingInspection,,FHRS,False,,,"CAFE INSIDE SELCO, 2 TIMPSON ROAD, MANCHESTER, M23 9LL"
+2026-12-02,2020422,Watan Sheeryakh,Restaurant/Cafe/Canteen,,240 C Wilmslow Road,,,M14 6LD,Manchester,AwaitingInspection,,FHRS,False,53.4436,-2.2186,"240 C Wilmslow Road, M14 6LD"
+2026-12-02,2020595,WILDFIRE @THE GREEN,Restaurant/Cafe/Canteen,The Green,Grape Street,Manchester,,M3 4AP,Manchester,AwaitingInspection,,FHRS,False,,,"The Green, Grape Street, Manchester, M3 4AP"
+2026-12-02,2020526,Xuzhou Express,Restaurant/Cafe/Canteen,,31 BLOOM STREET,MANCHESTER,,M1 3JE,Manchester,AwaitingInspection,,FHRS,False,53.477354,-2.2374315,"31 BLOOM STREET, MANCHESTER, M1 3JE"
+2026-12-02,2020420,Zalabya,Restaurant/Cafe/Canteen,,663 Wilmslow Road,Manchester,,M20 6RA,Manchester,AwaitingInspection,,FHRS,False,53.4180503,-2.2312641,"663 Wilmslow Road, Manchester, M20 6RA"
+2026-12-02,2020236,Big Bites London,Restaurant/Cafe/Canteen,106b North Street,Hornchurch,,,RM11 1SU,Havering,AwaitingInspection,,FHRS,False,51.567659,0.220269,"106b North Street, Hornchurch, RM11 1SU"
+2026-12-02,2020239,Burger HQ,Restaurant/Cafe/Canteen,139b Wennington Road,Rainham,,,RM13 9TR,Havering,AwaitingInspection,,FHRS,False,,,"139b Wennington Road, Rainham, RM13 9TR"
+2026-12-02,2020233,Chimneys and the Pie,Restaurant/Cafe/Canteen,,,,,,Havering,AwaitingInspection,,FHRS,False,,,
+2026-12-02,2020234,Jona Bakeshop,Restaurant/Cafe/Canteen,,,,,,Havering,AwaitingInspection,,FHRS,False,,,
+2026-12-02,2020242,Roneo Cafe,Restaurant/Cafe/Canteen,12a Roneo Corner,Hornchurch,,,RM12 4TN,Havering,AwaitingInspection,,FHRS,False,51.5653109,0.187642,"12a Roneo Corner, Hornchurch, RM12 4TN"
+2026-12-02,2020243,Smiths Fish & Chicken,Restaurant/Cafe/Canteen,7 Clockhouse Lane,Romford,,,RM5 3PH,Havering,AwaitingInspection,,FHRS,False,51.5996813,0.1631243,"7 Clockhouse Lane, Romford, RM5 3PH"
+2026-12-02,2020666,Apex Brewing Co also trading as The Paddock,Restaurant/Cafe/Canteen,Patson Hill Farm Patson Hill Lane,,Trent,Dorset,DT9 4SY,Dorset,AwaitingInspection,,FHRS,False,50.9696682,-2.5465691,"Patson Hill Farm Patson Hill Lane, Trent, Dorset, DT9 4SY"
+2026-12-02,2020650,Half Moon Stud,Restaurant/Cafe/Canteen,Half Moon Forest Lodge Farm,,Motcombe,Dorset,SP7 9PL,Dorset,Exempt,,FHRS,False,51.0213241577148,-2.22676610946655,"Half Moon Forest Lodge Farm, Motcombe, Dorset, SP7 9PL"
+2026-12-02,992115,SWRAC,Restaurant/Cafe/Canteen,Swannery Car Park Radipole Park Drive,,Weymouth,Dorset,,Dorset,Exempt,,FHRS,False,,,"Swannery Car Park Radipole Park Drive, Weymouth, Dorset"
+2026-12-02,2020652,WINSTONES,Restaurant/Cafe/Canteen,8 Cheap Street,,Sherborne,Dorset,DT9 3PX,Dorset,Exempt,,FHRS,False,50.9493637084961,-2.51684498786926,"8 Cheap Street, Sherborne, Dorset, DT9 3PX"
+2026-12-02,2020996,Mela (Swindon),Restaurant/Cafe/Canteen,The Mela,122 Victoria Road,Old Town,Swindon,SN1 3BH,Swindon,AwaitingInspection,,FHRS,False,51.5534891,-1.7774647,"The Mela, 122 Victoria Road, Old Town, Swindon, SN1 3BH"
+2026-12-02,2020761,Costa (operated by Moto  Hospitality),Restaurant/Cafe/Canteen,88 Bedale Road 0 Aiskew,Bedale,,DL8 1DT,,North Yorkshire,AwaitingInspection,,FHRS,False,54.2988518,-1.5664673,"88 Bedale Road 0 Aiskew, Bedale, DL8 1DT"
+2026-12-02,2020750,Metric Golf Club,Restaurant/Cafe/Canteen,2nd Floor The Lenz Hornbeam Park,,,Harrogate,HG2 8RA,North Yorkshire,5,2026-11-13,FHRS,False,53.9796931,-1.5243597,"2nd Floor The Lenz Hornbeam Park, Harrogate, HG2 8RA"
+2026-12-02,2020764,NIPO -Harrogate,Restaurant/Cafe/Canteen,46-48 Parliament Street,,,Harrogate,HG1 2RL,North Yorkshire,AwaitingInspection,,FHRS,False,53.9944982,-1.5435171,"46-48 Parliament Street, Harrogate, HG1 2RL"
+2026-12-02,2020755,Olive Catering @ Sofina Foods,Restaurant/Cafe/Canteen,NORTON GROVE INDUSTRIAL ESTATE HUGDEN WAY,,,NORTON,YO17 9NE,North Yorkshire,AwaitingInspection,,FHRS,False,54.1339089,-0.769089,"NORTON GROVE INDUSTRIAL ESTATE HUGDEN WAY, NORTON, YO17 9NE"
+2026-12-02,2020760,The Grail,Restaurant/Cafe/Canteen,38 Beulah Street,,,Harrogate,HG1 1QH,North Yorkshire,AwaitingInspection,,FHRS,False,53.9943768,-1.538819,"38 Beulah Street, Harrogate, HG1 1QH"
+2026-12-02,2020752,Vomero,Restaurant/Cafe/Canteen,10 Castle Court,,,Knaresborough,HG5 8AE,North Yorkshire,AwaitingInspection,,FHRS,False,54.0078919,-1.4674305,"10 Castle Court, Knaresborough, HG5 8AE"
+2026-12-02,692244,Box,Restaurant/Cafe/Canteen,Princes Street,Corbridge,Northumberland,,NE45 5AD,Northumberland,AwaitingInspection,,FHRS,False,54.974266,-2.017203,"Princes Street, Corbridge, Northumberland, NE45 5AD"
+2026-12-02,1695986,Big canteen,Restaurant/Cafe/Canteen,Big Canteen Tustin Estate Phase1,,Hillbeck Close,London,SE15 1ED,Southwark,AwaitingInspection,,FHRS,False,51.4810692,-0.0564503,"Big Canteen Tustin Estate Phase1, Hillbeck Close, London, SE15 1ED"
+2026-12-02,2021125,Faith kitchen,Restaurant/Cafe/Canteen,,10,Dunton Road,London,SE1 5TJ,Southwark,3,2026-10-13,FHRS,False,51.492673,-0.074665,"10, Dunton Road, London, SE1 5TJ"
+2026-12-02,2021129,Hagen blackfriars,Restaurant/Cafe/Canteen,,245a,Blackfriars Road,London,SE1 9AX,Southwark,AwaitingInspection,,FHRS,False,,,"245a, Blackfriars Road, London, SE1 9AX"
+2026-12-02,2021131,Mian noodle bar,Restaurant/Cafe/Canteen,,69,Camberwell Church Street,London,SE5 8TR,Southwark,AwaitingInspection,,FHRS,False,51.47406,-0.089604,"69, Camberwell Church Street, London, SE5 8TR"
+2026-12-02,2020397,KFC,Restaurant/Cafe/Canteen,KFC,2 Station Road,Queensferry,Flintshire,CH5 1SX,Flintshire,AwaitingInspection,,FHRS,False,53.2059316,-3.0237106,"KFC, 2 Station Road, Queensferry, Flintshire, CH5 1SX"
+2026-12-02,2020225,Starbucks,Restaurant/Cafe/Canteen,Unit 3 Bridgend Designer Outlet,,Bridgend,,CF32 9SU,Bridgend,AwaitingInspection,,FHRS,False,51.5322485,-3.5753662,"Unit 3 Bridgend Designer Outlet, Bridgend, CF32 9SU"
+2026-12-02,2020986,Food & Fix Ltd At The Queen Charlotte Inn,Restaurant/Cafe/Canteen,41 London Road,Andover,Hampshire,,SP10 2PR,Test Valley,AwaitingInspection,,FHRS,False,51.210149,-1.45763,"41 London Road, Andover, Hampshire, SP10 2PR"
+2026-12-02,2020984,Tech Hub,Restaurant/Cafe/Canteen,11 Seymour Lane,North Baddesley,Southampton,Hampshire,SO52 9FN,Test Valley,AwaitingInspection,,FHRS,False,50.9762038,-1.4486153,"11 Seymour Lane, North Baddesley, Southampton, Hampshire, SO52 9FN"
+2026-12-02,2020265,Chicken Badders,Restaurant/Cafe/Canteen,The Venture Inn Public House,11 Lesbourne Road,Reigate,Surrey,RH2 7JP,Reigate and Banstead,AwaitingInspection,,FHRS,False,51.2339954,-0.2019752,"The Venture Inn Public House, 11 Lesbourne Road, Reigate, Surrey, RH2 7JP"
+2026-12-02,184868,Buxted Football Club,Restaurant/Cafe/Canteen,Club House And Premisis Framfield Road,,Buxted,East Sussex,TN22 4LE,Wealden,5,2016-12-21,FHRS,False,,,"Club House And Premisis Framfield Road, Buxted, East Sussex, TN22 4LE"
+2026-12-02,2020375,Grazing Post,Restaurant/Cafe/Canteen,134 Corstorphine Road,Edinburgh,,,,Edinburgh (City of),Awaiting Inspection,2026-11-24,FHIS,False,,,"134 Corstorphine Road, Edinburgh"
+2026-12-02,2020386,Harrods Beauty Endin,Restaurant/Cafe/Canteen,St James Crescent,Edinburgh,,,EH1 3AD,Edinburgh (City of),Awaiting Inspection,2026-11-27,FHIS,False,55.95403225,-3.1885633,"St James Crescent, Edinburgh, EH1 3AD"
+2026-12-02,2020377,Jungle Stop,Restaurant/Cafe/Canteen,134 Corstorphine Road,Edinburgh,,,,Edinburgh (City of),Awaiting Inspection,2026-11-24,FHIS,False,,,"134 Corstorphine Road, Edinburgh"
+2026-12-02,2020376,Pink Flamingo,Restaurant/Cafe/Canteen,134 Corstorphine Road,Edinburgh,,,,Edinburgh (City of),Awaiting Inspection,2026-11-24,FHIS,False,,,"134 Corstorphine Road, Edinburgh"
+2026-12-02,2020818,FLIP OUT CWMBRAN,Restaurant/Cafe/Canteen,,34 The Mall,Cwmbran,,NP44 1PX,Torfaen,AwaitingInspection,,FHRS,False,51.6521889,-3.0205208,"34 The Mall, Cwmbran, NP44 1PX"
+2026-12-02,2020827,Starbucks,Restaurant/Cafe/Canteen,,28 Gwent Square,Cwmbran,,NP44 1PS,Torfaen,AwaitingInspection,,FHRS,False,51.653303,-3.021216,"28 Gwent Square, Cwmbran, NP44 1PS"
+2026-12-02,2020817,The Protein Shed,Restaurant/Cafe/Canteen,Unit 2,17-20 Gwent Square,Cwmbran,,NP44 1PW,Torfaen,AwaitingInspection,,FHRS,False,51.6536999,-3.0215088,"Unit 2, 17-20 Gwent Square, Cwmbran, NP44 1PW"
+2026-12-02,2020262,Chickings,Restaurant/Cafe/Canteen,132 Crwys Road,Cathays,Cardiff,,CF24 4NR,Caerdydd,AwaitingInspection,,FHRS,False,51.49669,-3.1808951,"132 Crwys Road, Cathays, Cardiff, CF24 4NR"
+2026-12-02,2020263,Coffi Lab,Restaurant/Cafe/Canteen,287 Cyncoed Road,Cyncoed,Cardiff,,CF23 6PA,Caerdydd,AwaitingInspection,,FHRS,False,51.5253515,-3.1659619,"287 Cyncoed Road, Cyncoed, Cardiff, CF23 6PA"
+2026-12-02,2020251,Korai Indian Takeaway,Restaurant/Cafe/Canteen,The Vulcan Lounge 2 Wyeverne Road,Cathays,Cardiff,,CF24 4BH,Caerdydd,AwaitingInspection,,FHRS,False,51.4897487,-3.1745654,"The Vulcan Lounge 2 Wyeverne Road, Cathays, Cardiff, CF24 4BH"
+2026-12-02,2020259,Lane7 Cardiff,Restaurant/Cafe/Canteen,Par 59 71 - 74 St Mary Street,Cathays,Cardiff,,CF10 1FA,Caerdydd,AwaitingInspection,,FHRS,False,51.4770034,-3.1773332,"Par 59 71 - 74 St Mary Street, Cathays, Cardiff, CF10 1FA"
+2026-12-02,2020261,Noodle bar,Restaurant/Cafe/Canteen,11 Pen-y-wain Road,Roath,Cardiff,,CF24 4GB,Caerdydd,AwaitingInspection,,FHRS,False,51.4978784,-3.1708846,"11 Pen-y-wain Road, Roath, Cardiff, CF24 4GB"
+2026-12-02,2020252,Yemenat,Restaurant/Cafe/Canteen,24 City Road,Roath,Cardiff,,CF24 3DL,Caerdydd,AwaitingInspection,,FHRS,False,51.486309,-3.165795,"24 City Road, Roath, Cardiff, CF24 3DL"
+2026-12-02,2020789,Bellissimo Di Castello (El Castello),Restaurant/Cafe/Canteen,El Castello Restaurant,198 Fleet Road,Fleet,,GU51 4BY,Hart,AwaitingInspection,,FHRS,False,,,"El Castello Restaurant, 198 Fleet Road, Fleet, GU51 4BY"
+2026-12-02,2020792,Olive Catering @ Meadows Buisness Park,Restaurant/Cafe/Canteen,2 Meadows Business Park,Station Approach,Blackwater,Camberley,GU17 9AB,Hart,AwaitingInspection,,FHRS,False,51.3335686,-0.77858,"2 Meadows Business Park, Station Approach, Blackwater, Camberley, GU17 9AB"
+2026-12-02,764220,Tesco Cafe,Restaurant/Cafe/Canteen,Tesco Stores Ltd,Belle Vue Way,Hartlepool,,TS25 1JZ,Hartlepool,5,2026-11-20,FHRS,False,54.665255,-1.218031,"Tesco Stores Ltd, Belle Vue Way, Hartlepool, TS25 1JZ"
+2026-12-02,2020835,Base,Restaurant/Cafe/Canteen,Communities Thirst at Trestle Arts  Base Trestle,The St Albans Arts Base,Russet Drive,St Albans,AL4 0JQ,St Albans City,AwaitingInspection,,FHRS,False,,,"Communities Thirst at Trestle Arts  Base Trestle, The St Albans Arts Base, Russet Drive, St Albans, AL4 0JQ"
+2026-12-02,2020831,Fig and Brie,Restaurant/Cafe/Canteen,3 Station Road,Harpenden,Hertfordshire,,AL5 4SA,St Albans City,AwaitingInspection,,FHRS,False,51.8144935,-0.3543924,"3 Station Road, Harpenden, Hertfordshire, AL5 4SA"
+2026-12-02,2020836,Sahan Restaurant and Bar,Restaurant/Cafe/Canteen,2-8 Hatfield Road,St Albans,Hertfordshire,,AL1 3RP,St Albans City,AwaitingInspection,,FHRS,False,51.754298,-0.335465,"2-8 Hatfield Road, St Albans, Hertfordshire, AL1 3RP"
+2026-12-02,2020904,Hope Housing,Restaurant/Cafe/Canteen,Millside House,131 Grattan Road,Bradford,,BD1 2HS,Bradford,AwaitingInspection,,FHRS,False,53.7948821,-1.7632542,"Millside House, 131 Grattan Road, Bradford, BD1 2HS"
+2026-12-02,2020895,Kiswa Food 2 Go,Restaurant/Cafe/Canteen,The Bungalow,Mount Street,Bradford,,BD3 9SW,Bradford,AwaitingInspection,,FHRS,False,,,"The Bungalow, Mount Street, Bradford, BD3 9SW"
+2026-12-02,326717,Rani Restaurant,Restaurant/Cafe/Canteen,,10 Church Street,Ilkley,,LS29 9DS,Bradford,AwaitingInspection,,FHRS,False,53.9264712,-1.8250081,"10 Church Street, Ilkley, LS29 9DS"
+2026-12-02,2020889,Papa Gee Limited (Unverified),Restaurant/Cafe/Canteen,PAPA GEE 5 PROSPECT STREET,CAVERSHAM,READING,,RG4 8JB,Reading,AwaitingInspection,,FHRS,False,51.4679438,-0.972299,"PAPA GEE 5 PROSPECT STREET, CAVERSHAM, READING, RG4 8JB"
+2026-12-02,2020289,M & R Cafe Ltd,Restaurant/Cafe/Canteen,Unit 13-14,Block G  Penmaen Industrial Estate,Pontllanfraith,Blackwood,NP12 2DQ,Caerffili,AwaitingInspection,,FHRS,False,51.6600664,-3.1877115,"Unit 13-14, Block G  Penmaen Industrial Estate, Pontllanfraith, Blackwood, NP12 2DQ"
+2026-12-02,2020288,The Darran,Restaurant/Cafe/Canteen,The Darran,2 St Marys Street,,Risca,NP11 6GU,Caerffili,AwaitingInspection,,FHRS,False,51.6158988,-3.1068596,"The Darran, 2 St Marys Street, Risca, NP11 6GU"
+2026-12-02,2020291,Village Coffee Shop,Restaurant/Cafe/Canteen,24 Church Street,,Bedwas,Caerphilly,CF83 8EB,Caerffili,AwaitingInspection,,FHRS,False,51.5914714,-3.1988719,"24 Church Street, Bedwas, Caerphilly, CF83 8EB"
+2026-12-02,1652507,Ipswich Town Football Club,Restaurant/Cafe/Canteen,Portman Road,Ipswich,Suffolk,,IP1 2DA,Ipswich,5,2026-11-08,FHRS,False,52.054236,1.144697,"Portman Road, Ipswich, Suffolk, IP1 2DA"
+2026-12-02,2020721,Boo Nottingham Drip Chicken Nottingham,Restaurant/Cafe/Canteen,,10 Trinity Square,,Nottingham,NG1 4AF,Nottingham City,AwaitingInspection,,FHRS,False,52.9560407,-1.1493289,"10 Trinity Square, Nottingham, NG1 4AF"
+2026-12-02,2020719,Cobs & Brews,Restaurant/Cafe/Canteen,,252 Beckhampton Road,,Nottingham,NG5 5PA,Nottingham City,AwaitingInspection,,FHRS,False,53.002756,-1.156818,"252 Beckhampton Road, Nottingham, NG5 5PA"
+2026-12-02,2020720,Hey! Danna,Restaurant/Cafe/Canteen,,7 Heathcoat Street,,Nottingham,NG1 3AF,Nottingham City,AwaitingInspection,,FHRS,False,52.953966,-1.143641,"7 Heathcoat Street, Nottingham, NG1 3AF"
+2026-12-02,2020717,Kanvas,Restaurant/Cafe/Canteen,Ground Floor Alfred House,Ashley Street,,Nottingham,NG3 1JG,Nottingham City,AwaitingInspection,,FHRS,False,52.9555803,-1.1353453,"Ground Floor Alfred House, Ashley Street, Nottingham, NG3 1JG"
+2026-12-02,2020716,Lasani Indo Persian,Restaurant/Cafe/Canteen,Ground Floor Castle Heights,72 Maid Marian Way,,Nottingham,NG1 6BJ,Nottingham City,AwaitingInspection,,FHRS,False,52.950919,-1.1521679,"Ground Floor Castle Heights, 72 Maid Marian Way, Nottingham, NG1 6BJ"
+2026-12-02,2020724,Nile Nights,Restaurant/Cafe/Canteen,,27 Radford Road,,Nottingham,NG7 5DQ,Nottingham City,AwaitingInspection,,FHRS,True,52.963094,-1.169426,"27 Radford Road, Nottingham, NG7 5DQ"
+2026-12-02,2020818,FLIP OUT CWMBRAN,Restaurant/Cafe/Canteen,,34 The Mall,Cwmbran,,NP44 1PX,Torfaen,AwaitingInspection,,FHRS,False,51.6521889,-3.0205208,"34 The Mall, Cwmbran, NP44 1PX"
+2026-12-02,2020827,Starbucks,Restaurant/Cafe/Canteen,,28 Gwent Square,Cwmbran,,NP44 1PS,Torfaen,AwaitingInspection,,FHRS,False,51.653303,-3.021216,"28 Gwent Square, Cwmbran, NP44 1PS"
+2026-12-02,2020817,The Protein Shed,Restaurant/Cafe/Canteen,Unit 2,17-20 Gwent Square,Cwmbran,,NP44 1PW,Torfaen,AwaitingInspection,,FHRS,False,51.6536999,-3.0215088,"Unit 2, 17-20 Gwent Square, Cwmbran, NP44 1PW"
+2026-12-02,2020950,BLAZE GRILL &PIZZA,Restaurant/Cafe/Canteen,Blaze Grill and Pizza,11 Sun Street,Waltham Abbey,Essex,EN9 1ER,Epping Forest,AwaitingInspection,,FHRS,False,51.6867358,-0.0015751,"Blaze Grill and Pizza, 11 Sun Street, Waltham Abbey, Essex, EN9 1ER"
+2026-12-02,2020336,Cafe 21,Restaurant/Cafe/Canteen,21 Minster Road,Minster-on-sea,Kent,,ME12 3JE,Swale,AwaitingInspection,,FHRS,False,51.422043,0.778162,"21 Minster Road, Minster-on-sea, Kent, ME12 3JE"
+2026-12-02,2020340,Swell Cafe,Restaurant/Cafe/Canteen,104 High Street,Sittingbourne,Kent,,ME10 4PL,Swale,AwaitingInspection,,FHRS,True,51.340497,0.73411,"104 High Street, Sittingbourne, Kent, ME10 4PL"
+2026-12-02,2020926,Bloxham Mill,Restaurant/Cafe/Canteen,Bloxham Mill Barford Road,,Bloxham,Oxfordshire,OX15 4FF,Cherwell,AwaitingInspection,,FHRS,False,52.0116084,-1.3711583,"Bloxham Mill Barford Road, Bloxham, Oxfordshire, OX15 4FF"
+2026-12-02,2020933,Cinnamon Tree,Restaurant/Cafe/Canteen,15 Market Square,,Bicester,Oxfordshire,OX26 6AD,Cherwell,5,2026-11-18,FHRS,False,51.8970923,-1.1510658,"15 Market Square, Bicester, Oxfordshire, OX26 6AD"
+2026-12-02,2020934,Gurkha Den,Restaurant/Cafe/Canteen,7 Church Street,,Bicester,Oxfordshire,OX26 6AY,Cherwell,AwaitingInspection,,FHRS,True,51.8965289,-1.1552329,"7 Church Street, Bicester, Oxfordshire, OX26 6AY"
+2026-12-02,2020927,SIP,Restaurant/Cafe/Canteen,11 - 12 Kidlington Centre High Street,,Kidlington,Oxfordshire,OX5 2DL,Cherwell,AwaitingInspection,,FHRS,False,51.8238072,-1.2884432,"11 - 12 Kidlington Centre High Street, Kidlington, Oxfordshire, OX5 2DL"
+2026-12-02,2020940,Starbucks,Restaurant/Cafe/Canteen,289 Oxford Road,,Kidlington,Oxfordshire,OX5 2PE,Cherwell,AwaitingInspection,,FHRS,True,51.8088783,-1.277553,"289 Oxford Road, Kidlington, Oxfordshire, OX5 2PE"
+2026-12-02,2020941,Starbucks,Restaurant/Cafe/Canteen,Argos At Sainsburys Pioneer Square Bure Place,,Bicester,Oxfordshire,OX26 6FA,Cherwell,AwaitingInspection,,FHRS,False,,,"Argos At Sainsburys Pioneer Square Bure Place, Bicester, Oxfordshire, OX26 6FA"
+2026-12-02,2020931,Stratton Audley Barn,Restaurant/Cafe/Canteen,West Farm Barns Launton Road,,Stratton Audley,Oxfordshire,OX27 9AS,Cherwell,5,2026-11-18,FHRS,False,51.9278553,-1.1173996,"West Farm Barns Launton Road, Stratton Audley, Oxfordshire, OX27 9AS"
+2026-12-02,2020932,The Bistro,Restaurant/Cafe/Canteen,Park Gardens Bath Road,,Banbury,Oxfordshire,OX16 9HQ,Cherwell,AwaitingInspection,,FHRS,False,52.0604603,-1.3443088,"Park Gardens Bath Road, Banbury, Oxfordshire, OX16 9HQ"
+2026-12-02,2020930,Zayka Grill & Lounge,Restaurant/Cafe/Canteen,13 Church Street,,Bicester,Oxfordshire,OX26 6AY,Cherwell,AwaitingInspection,,FHRS,False,51.8966203,-1.1554492,"13 Church Street, Bicester, Oxfordshire, OX26 6AY"
+2026-12-02,1435768,Champs Chicken and Pizza,Restaurant/Cafe/Canteen,34 Church Street,ENFIELD,,,EN2 6BA,Enfield,AwaitingInspection,,FHRS,False,51.652052,-0.084269,"34 Church Street, ENFIELD, EN2 6BA"
+2026-12-02,2020957,DOSTLAR OCAKBASI,Restaurant/Cafe/Canteen,Dostlar Ocakbasi,307-309 Hertford Road,LONDON,,N9 7ET,Enfield,AwaitingInspection,,FHRS,False,51.6342607,-0.0533191,"Dostlar Ocakbasi, 307-309 Hertford Road, LONDON, N9 7ET"
+2026-12-02,1101031,Community Learning in Partnership (CLIP),Restaurant/Cafe/Canteen,The Toll House,142 Bridge Street,,Gainsborough,DN21 1LP,West Lindsey,AwaitingInspection,,FHRS,False,53.3925559,-0.7757636,"The Toll House, 142 Bridge Street, Gainsborough, DN21 1LP"
+2026-12-02,1692735,Crown & Larder,Restaurant/Cafe/Canteen,,53-55 Queen Street,,Market Rasen,LN8 3EN,West Lindsey,AwaitingInspection,,FHRS,False,53.3871459,-0.334176,"53-55 Queen Street, Market Rasen, LN8 3EN"
+2026-12-02,2020369,Lexie’s Cake Corner,Restaurant/Cafe/Canteen,Keelby United Football Club,Stallingborough Road,,Keelby,DN41 8DH,West Lindsey,AwaitingInspection,,FHRS,False,,,"Keelby United Football Club, Stallingborough Road, Keelby, DN41 8DH"
+2026-12-02,1844318,Goood,Restaurant/Cafe/Canteen,33 Midworth Street,,Mansfield,Nottinghamshire,NG18 1AT,Mansfield,4,2026-02-10,FHRS,False,53.1428361,-1.1943221,"33 Midworth Street, Mansfield, Nottinghamshire, NG18 1AT"
+2026-12-02,2020843,Pepe's Piri Piri,Restaurant/Cafe/Canteen,52 - 54 West Gate,,Mansfield,Nottinghamshire,NG18 1RR,Mansfield,AwaitingInspection,,FHRS,False,53.1460561,-1.1985977,"52 - 54 West Gate, Mansfield, Nottinghamshire, NG18 1RR"
+2026-12-02,2020704,Costa Coffee,Restaurant/Cafe/Canteen,Whitehills Business Park Lytham St Annes Way,,Blackpool,,FY4 5PQ,Fylde,AwaitingInspection,,FHRS,False,,,"Whitehills Business Park Lytham St Annes Way, Blackpool, FY4 5PQ"
+2026-12-02,2020706,FUEL’D,Restaurant/Cafe/Canteen,Preston Road,,Lytham St. Annes,,FY8 5AT,Fylde,AwaitingInspection,,FHRS,False,53.74337344,-2.94197229,"Preston Road, Lytham St. Annes, FY8 5AT"
+2026-12-02,2020705,Simons cafe,Restaurant/Cafe/Canteen,Kirkgate Kirkham,,Preston,,PR4 2UJ,Fylde,AwaitingInspection,,FHRS,False,,,"Kirkgate Kirkham, Preston, PR4 2UJ"
+2026-12-02,2020306,ALU NOODLE,Restaurant/Cafe/Canteen,,13 Perry Road,City Centre,Bristol,BS1 5BG,Bristol,AwaitingInspection,,FHRS,False,51.4567448,-2.5979507,"13 Perry Road, City Centre, Bristol, BS1 5BG"
+2026-12-02,2020308,Anna's Cookie Cafe,Restaurant/Cafe/Canteen,,,,,,Bristol,AwaitingInspection,,FHRS,False,,,
+2026-12-02,2020297,Devereaux,Restaurant/Cafe/Canteen,,,,,,Bristol,AwaitingInspection,,FHRS,False,,,
+2026-12-02,2020294,Naz's Kitchen,Restaurant/Cafe/Canteen,,227 Hillside Road,St George,Bristol,BS5 7PU,Bristol,AwaitingInspection,,FHRS,False,51.459139,-2.524269,"227 Hillside Road, St George, Bristol, BS5 7PU"
+2026-12-02,2020307,Ron’s Cafe,Restaurant/Cafe/Canteen,,10 Canford Lane,Westbury On Trym,Bristol,BS9 3DH,Bristol,AwaitingInspection,,FHRS,False,51.4928952,-2.6194795,"10 Canford Lane, Westbury On Trym, Bristol, BS9 3DH"
+2026-12-02,2020201,Almondsbury Creative,Restaurant/Cafe/Canteen,Almondsbury Sports And Social Centre,Gloucester Road,Almondsbury,South Gloucestershire,BS32 4AA,South Gloucestershire,AwaitingInspection,,FHRS,False,51.5495915,-2.5680073,"Almondsbury Sports And Social Centre, Gloucester Road, Almondsbury, South Gloucestershire, BS32 4AA"
+2026-12-02,2020198,Olive Catering @ Smurfit Kappa Yate T/A Sodexo Ltd,Restaurant/Cafe/Canteen,Smurfit Kappa Corrugated Uk Ltd,Woodward Avenue,Yate,South Gloucestershire,BS37 5AP,South Gloucestershire,AwaitingInspection,,FHRS,False,51.536891,-2.438468,"Smurfit Kappa Corrugated Uk Ltd, Woodward Avenue, Yate, South Gloucestershire, BS37 5AP"
+2026-12-02,2020210,Beans and Bowls,Restaurant/Cafe/Canteen,,201 Field End Road,,Eastcote,HA5 1QZ,Hillingdon,AwaitingInspection,,FHRS,False,51.5771316,-0.3977011,"201 Field End Road, Eastcote, HA5 1QZ"

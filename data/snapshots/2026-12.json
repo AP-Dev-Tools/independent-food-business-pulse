@@ -1,0 +1,14 @@
+{
+  "month": "2026-12",
+  "days": [
+    {
+      "date": "2026-12-02",
+      "MOBILE": 33187,
+      "RESTAURANT_CAFE": 147651,
+      "TAKEAWAY": 65990,
+      "PUB_BAR": 53499,
+      "HOTEL": 15532,
+      "total": 315859
+    }
+  ]
+}
