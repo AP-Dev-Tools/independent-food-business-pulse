@@ -249,3 +249,49 @@ date_added,FHRSID,BusinessName,BusinessType,AddressLine1,AddressLine2,AddressLin
 2026-12-04,2021510,Grand & Co Bespoke Catering,Mobile caterer,,,,,,North Norfolk,AwaitingInspection,,FHRS,False,,,
 2026-12-04,2021610,Mobile - RAW,Mobile caterer,,,,,,West Lancashire,AwaitingInspection,,FHRS,False,,,
 2026-12-04,2021451,Anglesey and Gwynedd Potatoes and Veg,Mobile caterer,Bryn Iddon Lôn Isaf,,Morfa Nefyn,Gwynedd,LL53 6BS,Gwynedd,AwaitingInspection,,FHRS,False,,,"Bryn Iddon Lôn Isaf, Morfa Nefyn, Gwynedd, LL53 6BS"
+2026-12-05,2021960,Deanos Grill,Mobile caterer,The Old Bell,Pines Hill,Stansted,,CM24 8EY,Uttlesford,AwaitingInspection,,FHRS,False,51.897416,0.191213,"The Old Bell, Pines Hill, Stansted, CM24 8EY"
+2026-12-05,2021949,Ooops Burger,Mobile caterer,Curles Farm,Pelham Road,Clavering,Saffron Walden,CB11 4PW,Uttlesford,AwaitingInspection,,FHRS,False,51.9603636,0.1339048,"Curles Farm, Pelham Road, Clavering, Saffron Walden, CB11 4PW"
+2026-12-05,2021958,Smith And Sons,Mobile caterer,,,,,,Uttlesford,AwaitingInspection,,FHRS,False,,,
+2026-12-05,1624661,Women Of Grace Uk,Mobile caterer,,,,,,Uttlesford,Exempt,,FHRS,False,,,
+2026-12-05,2022070,Crouch Bowling Club,Mobile caterer,Crouch Bowling Club Bramber Lane,,Seaford,East Sussex,BN25 1PY,Lewes,AwaitingInspection,,FHRS,False,,,"Crouch Bowling Club Bramber Lane, Seaford, East Sussex, BN25 1PY"
+2026-12-05,2021847,The Humble Coffee Stop,Mobile caterer,Sawtons View Nursery Port Road Dawlish,,,,EX7 0NY,Teignbridge,AwaitingInspection,,FHRS,False,,,"Sawtons View Nursery Port Road Dawlish, EX7 0NY"
+2026-12-05,468892,Global Fusion,Mobile caterer,,ST PAULS CHURCH HALL STOKE NEWINGTON ROAD,Hackney,London,N16 7UY,Hackney,Exempt,,FHRS,False,51.5570172,-0.0736267,"ST PAULS CHURCH HALL STOKE NEWINGTON ROAD, Hackney, London, N16 7UY"
+2026-12-05,2021806,My Chocolate,Mobile caterer,,22 Waterson Street London,Hackney,London,E2 8HL,Hackney,AwaitingInspection,,FHRS,False,51.5284589,-0.0764901,"22 Waterson Street London, Hackney, London, E2 8HL"
+2026-12-05,2022120,Tommy's Seafood,Mobile caterer,437 Tonbridge Road,Maidstone,Kent,,ME16 8NJ,Maidstone,AwaitingInspection,,FHRS,False,51.267878,0.489169,"437 Tonbridge Road, Maidstone, Kent, ME16 8NJ"
+2026-12-05,2021909,Crumble,Mobile caterer,,,,,,Tameside,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021910,Truly Scrumptious,Mobile caterer,,,,,,Tameside,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021939,Suya republic,Mobile caterer,,,,,,Telford and Wrekin Council,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2022135,ELIM ROMANIAN OUTREACH,Mobile caterer,,,,,,Three Rivers,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021736,Ceylon Fresh Fish,Mobile caterer,,,,,,Buckinghamshire,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021885,My Colombia,Mobile caterer,87-92 Ashford Designer Outlet Kimberley Way,,Ashford,,TN24 0SD,Ashford,AwaitingInspection,,FHRS,False,51.1371756,0.8765552,"87-92 Ashford Designer Outlet Kimberley Way, Ashford, TN24 0SD"
+2026-12-05,2022313,Ambalamba,Mobile caterer,Flat 3,59 Belsize Park Gardens,,London,NW3 4JN,Camden,AwaitingInspection,,FHRS,False,51.5470382,-0.1663547,"Flat 3, 59 Belsize Park Gardens, London, NW3 4JN"
+2026-12-05,1985732,Really Awesome Coffee Boston,Mobile caterer,,,,,,Boston,5,2026-11-13,FHRS,False,,,
+2026-12-05,2021828,Gourmet Smoked Corn Bar,Mobile caterer,,,,,,Antrim and Newtownabbey,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021827,HAPPY SWEETS,Mobile caterer,,,,,,Antrim and Newtownabbey,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2014375,Captain Jacks,Mobile caterer,,Richards Dry Dock Southtown Road,Great Yarmouth,Norfolk,NR31 9FP,Great Yarmouth,AwaitingInspection,,FHRS,False,,,"Richards Dry Dock Southtown Road, Great Yarmouth, Norfolk, NR31 9FP"
+2026-12-05,2021728,Wings 15,Mobile caterer,North Car Park,Charter Way,Braintree,Essex,CM77 8YH,Braintree,AwaitingInspection,,FHRS,False,,,"North Car Park, Charter Way, Braintree, Essex, CM77 8YH"
+2026-12-05,2021920,Tipsy Mule,Mobile caterer,64 Maes-y-sarn,Pentyrch,Cardiff,,CF15 9QR,Cardiff,AwaitingInspection,,FHRS,False,51.5324194,-3.3019302,"64 Maes-y-sarn, Pentyrch, Cardiff, CF15 9QR"
+2026-12-05,2022132,Aquora Wellness Tea,Mobile caterer,Brixton Market,Electric Avenue,London,,,Lambeth,AwaitingInspection,,FHRS,False,,,"Brixton Market, Electric Avenue, London"
+2026-12-05,2022031,The Tipsy Bean,Mobile caterer,,,,,,Bassetlaw,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021920,Tipsy Mule,Mobile caterer,64 Maes-y-sarn,Pentyrch,Cardiff,,CF15 9QR,Caerdydd,AwaitingInspection,,FHRS,False,51.5324194,-3.3019302,"64 Maes-y-sarn, Pentyrch, Cardiff, CF15 9QR"
+2026-12-05,2021778,AM:PM,Mobile caterer,,,,,,Cambridge City,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021771,Cheese pull,Mobile caterer,,,,,,Cambridge City,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021772,Golgappa,Mobile caterer,144 Cherry Hinton Road,,Cambridge,Cambridgeshire,CB1 7AJ,Cambridge City,AwaitingInspection,,FHRS,False,52.187915,0.1436553,"144 Cherry Hinton Road, Cambridge, Cambridgeshire, CB1 7AJ"
+2026-12-05,2021776,Mini's Coffee Cart/Mini’s Matcha,Mobile caterer,34 Cheddars Lane,,Cambridge,Cambridgeshire,CB5 8LD,Cambridge City,AwaitingInspection,,FHRS,False,52.2129549,0.1452952,"34 Cheddars Lane, Cambridge, Cambridgeshire, CB5 8LD"
+2026-12-05,2022048,Y11 Food & Beverage,Mobile caterer,The Clock Long Street,,Atherstone,Warwickshire,CV9 1AU,North Warwickshire,AwaitingInspection,,FHRS,False,,,"The Clock Long Street, Atherstone, Warwickshire, CV9 1AU"
+2026-12-05,2019849,Bon Crêpe & Coffee,Mobile caterer,,,,,,East Cambridgeshire,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021873,The Kitchen Hub,Mobile caterer,,,,,,Basingstoke and Deane,AwaitingInspection,,FHRS,False,,,
+2026-12-05,1986008,Little Luxe,Mobile caterer,,,,,,Havering,5,2026-11-20,FHRS,False,,,
+2026-12-05,2021743,The Pasta Peeps,Mobile caterer,,,,,,Tandridge,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2022165,Bristol Chicken Rice,Mobile caterer,,,,,,Bristol,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2022207,Kims K Food,Mobile caterer,Unit 1 To 3 Broadway Retail Park Cricklewood Lane,,,,NW2 1ES,Barnet,AwaitingInspection,,FHRS,False,,,"Unit 1 To 3 Broadway Retail Park Cricklewood Lane, NW2 1ES"
+2026-12-05,2022206,The Sweet Wheels Co,Mobile caterer,,,,,,Barnet,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2022003,Vegicrate,Mobile caterer,,,,,,North Lanarkshire,Awaiting Inspection,,FHIS,False,,,
+2026-12-05,1759398,Hannah's Kitchen And Cornish Crepes,Mobile caterer,,,,,,Cornwall,5,2026-12-02,FHRS,False,,,
+2026-12-05,1921992,Lanow Coffee And Sauna,Mobile caterer,C Bay Cafe,Crantock Bay Apartments,West Pentire,Crantock,TR8 5SE,Cornwall,5,2026-11-25,FHRS,False,50.4039149,-5.1295026,"C Bay Cafe, Crantock Bay Apartments, West Pentire, Crantock, TR8 5SE"
+2026-12-05,1960663,Shaka Shaka,Mobile caterer,,,,,,Cornwall,5,2026-11-26,FHRS,False,,,
+2026-12-05,2014432,Silver Bullet Bar,Mobile caterer,Merry Meeting Farm,Roseworthy Hill,Roseworthy,Camborne,TR14 0DS,Cornwall,5,2026-11-26,FHRS,False,50.2095158,-5.3370552,"Merry Meeting Farm, Roseworthy Hill, Roseworthy, Camborne, TR14 0DS"
+2026-12-05,2021686,Christmas Hut,Mobile caterer,,,,,,Sandwell,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021681,Coffee Kings,Mobile caterer,,,,,,Sandwell,AwaitingInspection,,FHRS,False,,,
+2026-12-05,2021971,The Cart-Elle Collective,Mobile caterer,,,,,,Herefordshire,AwaitingInspection,,FHRS,False,,,
+2026-12-05,1998196,Ruby's Kitchen,Mobile caterer,Unit 19,Burnett Business Park,Saltford,Bath And North East Somerset,BS31 2ED,Bath and North East Somerset,5,2026-11-30,FHRS,False,,,"Unit 19, Burnett Business Park, Saltford, Bath And North East Somerset, BS31 2ED"
