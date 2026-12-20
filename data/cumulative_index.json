@@ -7848,6 +7848,19 @@
           "count": 2
         }
       }
+    },
+    {
+      "date": "2026-12-20",
+      "files": {
+        "RESTAURANT_CAFE": {
+          "file": "RESTAURANT_CAFE/2026-12.csv",
+          "count": 2
+        },
+        "PUB_BAR": {
+          "file": "PUB_BAR/2026-12.csv",
+          "count": 2
+        }
+      }
     }
   ]
 }
