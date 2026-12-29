@@ -7995,6 +7995,15 @@
           "count": 1
         }
       }
+    },
+    {
+      "date": "2026-12-29",
+      "files": {
+        "TAKEAWAY": {
+          "file": "TAKEAWAY/2026-12.csv",
+          "count": 1
+        }
+      }
     }
   ]
 }
