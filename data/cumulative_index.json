@@ -8021,6 +8021,31 @@
           "count": 23
         }
       }
+    },
+    {
+      "date": "2026-12-31",
+      "files": {
+        "TAKEAWAY": {
+          "file": "TAKEAWAY/2026-12.csv",
+          "count": 18
+        },
+        "RESTAURANT_CAFE": {
+          "file": "RESTAURANT_CAFE/2026-12.csv",
+          "count": 65
+        },
+        "MOBILE": {
+          "file": "MOBILE/2026-12.csv",
+          "count": 11
+        },
+        "PUB_BAR": {
+          "file": "PUB_BAR/2026-12.csv",
+          "count": 12
+        },
+        "HOTEL": {
+          "file": "HOTEL/2026-12.csv",
+          "count": 6
+        }
+      }
     }
   ]
 }
