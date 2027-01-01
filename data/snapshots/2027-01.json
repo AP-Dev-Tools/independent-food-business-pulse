@@ -1,0 +1,14 @@
+{
+  "month": "2027-01",
+  "days": [
+    {
+      "date": "2027-01-01",
+      "MOBILE": 33073,
+      "RESTAURANT_CAFE": 147441,
+      "TAKEAWAY": 66125,
+      "PUB_BAR": 53424,
+      "HOTEL": 15478,
+      "total": 315541
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+date_added,FHRSID,BusinessName,BusinessType,AddressLine1,AddressLine2,AddressLine3,AddressLine4,PostCode,LocalAuthorityName,RatingValue,RatingDate,SchemeType,NewRatingPending,Latitude,Longitude,AddressSingleLine
+2027-01-01,2029030,Food Station,Mobile caterer,,,,,,Gravesham,AwaitingInspection,,FHRS,False,,,
+2027-01-01,1999621,Wild Thai Fusion,Mobile caterer,Pennsylvania Farm,Wilmington Hill,Newton St Loe,Bath,BA2 9JD,Bath and North East Somerset,5,2026-12-14,FHRS,False,51.366039,-2.420961,"Pennsylvania Farm, Wilmington Hill, Newton St Loe, Bath, BA2 9JD"
+2027-01-01,2029057,Vivelis,Mobile caterer,,,,,,Kensington and Chelsea,AwaitingInspection,,FHRS,False,,,
+2027-01-01,2029096,Nicos Pollos,Mobile caterer,,,,,,East Hertfordshire,AwaitingInspection,,FHRS,False,,,
+2027-01-01,1936404,Berry in Love,Mobile caterer,,,,,,Central Bedfordshire,AwaitingInspection,,FHRS,False,,,
+2027-01-01,1182362,Liquid Mobile Bar,Mobile caterer,3 Foresters Close,Haynes,Bedfordshire,,MK45 3PR,Central Bedfordshire,5,2022-04-28,FHRS,False,52.0678431,-0.3967871,"3 Foresters Close, Haynes, Bedfordshire, MK45 3PR"
+2027-01-01,1345265,Liquid Mobile Bar,Mobile caterer,Unit 11 Rectory Farm,Meppershall Road,Upper Stondon,Bedfordshire,SG16 6LJ,Central Bedfordshire,5,2021-11-17,FHRS,False,52.0060232,-0.3291047,"Unit 11 Rectory Farm, Meppershall Road, Upper Stondon, Bedfordshire, SG16 6LJ"
+2027-01-01,2029021,North Side,Mobile caterer,Stratford International DLR Station,International Way,Stratford,London,E20 1YY,Newham,AwaitingInspection,,FHRS,False,51.54554333,-0.00903376,"Stratford International DLR Station, International Way, Stratford, London, E20 1YY"
